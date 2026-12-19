@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="O_5Nz9O5nECb91m1Ux0LCQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="102, 353, 143, 13" ElementType="Text" ElementVisibilityArgument="Interactive" Guid="136cdeaa-2988-4e4f-a82e-1360039f5ce5" NativeTextArgument="Przetwarzanie wyciągu z konta" ScopeSelectorArgument="&lt;wnd app='sap business one.exe' cls='TMFrameClass' title='MLP - SAP Business One 10.0' /&gt;" SearchSteps="TextNative" TargetType="NativeTextBased" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="52b6d46da60e66ef6b96d55d27fc77d4.jpg" xmlns="">04Z-t-R07mkSg5eXVd8-u4g</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

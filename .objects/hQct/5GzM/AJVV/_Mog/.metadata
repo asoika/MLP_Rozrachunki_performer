@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Wyszukiwanie danych pod…",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "_MogO201hE2oqLqE0zP5ig",
+  "Reference": "-QShQv1c1kOkvjbFYshpdg/_MogO201hE2oqLqE0zP5ig",
+  "ParentRef": "-QShQv1c1kOkvjbFYshpdg/AJVVssOUs0aotYUFhw34ug",
+  "Created": "2026-12-16T13:33:49.7393903Z",
+  "Updated": "2026-12-16T13:33:49.7393903Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.3.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.7.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,12 @@
+﻿{
+  "Name": "MLP - SAP Business One 10.0",
+  "Type": "App",
+  "Id": "7VXg3H9ch0Gcijqed1Mo3A",
+  "Reference": "-QShQv1c1kOkvjbFYshpdg/7VXg3H9ch0Gcijqed1Mo3A",
+  "Created": "2026-12-10T11:53:06.727587Z",
+  "Updated": "2026-12-10T11:53:06.727587Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.3.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.7.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

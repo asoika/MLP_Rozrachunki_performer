@@ -1,0 +1,679 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Test" VisualBasic.Settings="{x:Null}" sap2010:WorkflowViewState.IdRef="Test_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:p="http://schemas.uipath.com/workflow/activities/cv" xmlns:p1="http://schemas.uipath.com/workflow/activities/ocr" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Drawing;assembly=System.Drawing.Common" xmlns:sd1="clr-namespace:System.Drawing;assembly=System.Drawing.Primitives" xmlns:uc="clr-namespace:UiPath.CV;assembly=UiPath.CV" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.CV</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.Vision.OCR</x:String>
+      <x:String>UiPath.OCR.Contracts</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>UiPath.CV.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>UiPath.OCR.Activities</x:String>
+      <x:String>UiPath.OCR.Contracts.Activities</x:String>
+      <x:String>UiPath.CV.Activities.Interfaces</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.CV</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.Vision.Core</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Core</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Contracts</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>UiPath.CV.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Testing.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.CodeDom</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic.Forms</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic.Core</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="Test" sap:VirtualizedContainerService.HintSize="520,1683" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <p:CVScope ContinueOnError="{x:Null}" DelayBefore="{x:Null}" ScopeId="{x:Null}" ScrollOffset="{x:Null}" Server="{x:Null}" CvMethod="ElementDetection, OCR" DesignTimeCacheId="76395706-3d83-40c3-b786-62e9f4bcb2a5" DisplayName="CV Screen Scope 'client Wyciąg'" sap:VirtualizedContainerService.HintSize="520,1637" sap2010:WorkflowViewState.IdRef="CVScope_1" SendOnPremData="False" Version="V6">
+      <p:CVScope.Body>
+        <ActivityAction x:TypeArguments="x:Object">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="x:Object" Name="CVSessionData" />
+          </ActivityAction.Argument>
+          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="520,1615" sap2010:WorkflowViewState.IdRef="Sequence_3">
+            <Sequence.Variables>
+              <Variable x:TypeArguments="uc:CvString" Name="KrajRegion">
+                <Variable.Default>
+                  <VisualBasicValue x:TypeArguments="uc:CvString" ExpressionText="&quot;Poland&quot;" />
+                </Variable.Default>
+              </Variable>
+              <Variable x:TypeArguments="uc:CvString" Name="BankNazwa">
+                <Variable.Default>
+                  <VisualBasicValue x:TypeArguments="uc:CvString" ExpressionText="&quot;148 FENIKS PV&quot;" />
+                </Variable.Default>
+              </Variable>
+              <Variable x:TypeArguments="uc:CvString" Name="Konto">
+                <Variable.Default>
+                  <VisualBasicValue x:TypeArguments="uc:CvString" ExpressionText="&quot;80105000861000009151664845&quot;" />
+                </Variable.Default>
+              </Variable>
+              <Variable x:TypeArguments="uc:CvString" Name="IBAN">
+                <Variable.Default>
+                  <VisualBasicValue x:TypeArguments="uc:CvString" ExpressionText="&quot;PL80105000861000009151664845&quot;" />
+                </Variable.Default>
+              </Variable>
+              <Variable x:TypeArguments="uc:CvString" Name="KontoKG">
+                <Variable.Default>
+                  <VisualBasicValue x:TypeArguments="uc:CvString" ExpressionText="&quot;110-2-14802011&quot;" />
+                </Variable.Default>
+              </Variable>
+            </Sequence.Variables>
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <p:CvSelectItemWithDescriptor DelayScreenshotAfterScroll="{x:Null}" DeselectAfter="{x:Null}" InRegion="{x:Null}" SendWindowMessages="{x:Null}" SimulateType="{x:Null}" Activate="True" ClickBeforeTyping="True" Descriptor="[&quot;Target: InputBox (130,13,130,15)&quot; +&#xA;&quot;Anchor: Text 'Kraj/region' (17,15,53,13)&quot;]" DesignTimeCacheId="76395706-3d83-40c3-b786-62e9f4bcb2a5" DesignTimeScaleFactor="1" DisplayName="CV Dropdown Select - 'KrajRegion'" EmptyField="False" sap:VirtualizedContainerService.HintSize="486,219" sap2010:WorkflowViewState.IdRef="CvSelectItemWithDescriptor_1" InformativeScreenshot="bb957b5b77c44f9810d1ae7b31b2af94" NumberOfScrolls="2" ScrollDirection="None" Text="[KrajRegion]" Version="V6">
+              <p:CvSelectItemWithDescriptor.DesignTimeDescriptor>
+                <uc:CvDescriptor Id="e415cdda-fcf4-4901-b02c-3934b062dfda">
+                  <uc:CvDescriptor.Anchors>
+                    <x:Array Type="uc:CvElementDescriptor">
+                      <uc:CvElementDescriptor CellExtraInfo="{x:Null}" DesignTimeArea="17, 15, 53, 13" ElementType="Text" Text="Kraj/region" />
+                    </x:Array>
+                  </uc:CvDescriptor.Anchors>
+                  <uc:CvDescriptor.Target>
+                    <uc:CvElementDescriptor CellExtraInfo="{x:Null}" DesignTimeArea="130, 13, 130, 15" ElementType="InputBox" />
+                  </uc:CvDescriptor.Target>
+                </uc:CvDescriptor>
+              </p:CvSelectItemWithDescriptor.DesignTimeDescriptor>
+              <p:CvSelectItemWithDescriptor.Target>
+                <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Selector="{x:Null}" Id="7e252ffe-6dd1-4950-89b6-864087104a09">
+                  <ui:Target.TimeoutMS>
+                    <InArgument x:TypeArguments="x:Int32" />
+                  </ui:Target.TimeoutMS>
+                  <ui:Target.WaitForReady>
+                    <InArgument x:TypeArguments="ui:WaitForReady" />
+                  </ui:Target.WaitForReady>
+                </ui:Target>
+              </p:CvSelectItemWithDescriptor.Target>
+            </p:CvSelectItemWithDescriptor>
+            <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="486,136" sap2010:WorkflowViewState.IdRef="CommentOut_2">
+              <ui:CommentOut.Body>
+                <Sequence DisplayName="Ignored Activities" sap:VirtualizedContainerService.HintSize="450,25" sap2010:WorkflowViewState.IdRef="Sequence_4">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                      <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <p:CvSelectItemWithDescriptor DelayScreenshotAfterScroll="{x:Null}" DeselectAfter="{x:Null}" InRegion="{x:Null}" SendWindowMessages="{x:Null}" SimulateType="{x:Null}" Activate="True" ClickBeforeTyping="True" Descriptor="[&quot;Target: InputBox (131,29,130,14)&quot; +&#xA;&quot;Anchor: Text 'Bank' (18,30,25,11)&quot;]" DesignTimeCacheId="76395706-3d83-40c3-b786-62e9f4bcb2a5" DesignTimeScaleFactor="1" DisplayName="CV Dropdown Select - 'BankNazwa'" EmptyField="False" sap:VirtualizedContainerService.HintSize="416,210" sap2010:WorkflowViewState.IdRef="CvSelectItemWithDescriptor_2" InformativeScreenshot="dec63039ef143fa363ac19eca61195c8" NumberOfScrolls="2" ScrollDirection="None" Text="[BankNazwa]" Version="V6">
+                    <p:CvSelectItemWithDescriptor.DesignTimeDescriptor>
+                      <uc:CvDescriptor Id="f547558a-6de8-4109-9898-fb1d5278b550">
+                        <uc:CvDescriptor.Anchors>
+                          <x:Array Type="uc:CvElementDescriptor">
+                            <uc:CvElementDescriptor CellExtraInfo="{x:Null}" DesignTimeArea="18, 30, 25, 11" ElementType="Text" Text="Bank" />
+                          </x:Array>
+                        </uc:CvDescriptor.Anchors>
+                        <uc:CvDescriptor.Target>
+                          <uc:CvElementDescriptor CellExtraInfo="{x:Null}" DesignTimeArea="131, 29, 130, 14" ElementType="InputBox" />
+                        </uc:CvDescriptor.Target>
+                      </uc:CvDescriptor>
+                    </p:CvSelectItemWithDescriptor.DesignTimeDescriptor>
+                    <p:CvSelectItemWithDescriptor.Target>
+                      <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Selector="{x:Null}" Id="eb0c424c-e622-4a9b-8ef3-af53a7d0398a">
+                        <ui:Target.TimeoutMS>
+                          <InArgument x:TypeArguments="x:Int32" />
+                        </ui:Target.TimeoutMS>
+                        <ui:Target.WaitForReady>
+                          <InArgument x:TypeArguments="ui:WaitForReady" />
+                        </ui:Target.WaitForReady>
+                      </ui:Target>
+                    </p:CvSelectItemWithDescriptor.Target>
+                  </p:CvSelectItemWithDescriptor>
+                </Sequence>
+              </ui:CommentOut.Body>
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+            </ui:CommentOut>
+            <p:CvSelectItemWithDescriptor DelayScreenshotAfterScroll="{x:Null}" DeselectAfter="{x:Null}" InRegion="{x:Null}" SendWindowMessages="{x:Null}" SimulateType="{x:Null}" Activate="True" ClickBeforeTyping="True" Descriptor="[&quot;Target: InputBox (131,29,130,14)&quot; +&#xD;&#xA;&quot;Anchor: Text 'Bank' (18,30,25,11)&quot;]" DesignTimeCacheId="76395706-3d83-40c3-b786-62e9f4bcb2a5" DesignTimeScaleFactor="1" DisplayName="CV Dropdown Select - 'Inputbox'" EmptyField="False" sap:VirtualizedContainerService.HintSize="486,219" sap2010:WorkflowViewState.IdRef="CvSelectItemWithDescriptor_7" InformativeScreenshot="dec63039ef143fa363ac19eca61195c8" NumberOfScrolls="2" ScrollDirection="None" Text="[Split(BankNazwa, &quot; &quot;c)(0)]" Version="V6">
+              <p:CvSelectItemWithDescriptor.DesignTimeDescriptor>
+                <uc:CvDescriptor Id="904a4e0c-ca26-4e71-ba69-77fe9436a1f8">
+                  <uc:CvDescriptor.Anchors>
+                    <x:Array Type="uc:CvElementDescriptor">
+                      <uc:CvElementDescriptor CellExtraInfo="{x:Null}" DesignTimeArea="18, 30, 25, 11" ElementType="Text" Text="Bank" />
+                    </x:Array>
+                  </uc:CvDescriptor.Anchors>
+                  <uc:CvDescriptor.Target>
+                    <uc:CvElementDescriptor CellExtraInfo="{x:Null}" DesignTimeArea="131, 29, 130, 14" ElementType="InputBox" />
+                  </uc:CvDescriptor.Target>
+                </uc:CvDescriptor>
+              </p:CvSelectItemWithDescriptor.DesignTimeDescriptor>
+              <p:CvSelectItemWithDescriptor.Target>
+                <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Selector="{x:Null}" Id="a94ab9ef-8f59-41a1-bccf-4cc95e567065">
+                  <ui:Target.TimeoutMS>
+                    <InArgument x:TypeArguments="x:Int32" />
+                  </ui:Target.TimeoutMS>
+                  <ui:Target.WaitForReady>
+                    <InArgument x:TypeArguments="ui:WaitForReady" />
+                  </ui:Target.WaitForReady>
+                </ui:Target>
+              </p:CvSelectItemWithDescriptor.Target>
+            </p:CvSelectItemWithDescriptor>
+            <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="486,57" sap2010:WorkflowViewState.IdRef="CommentOut_3">
+              <ui:CommentOut.Body>
+                <Sequence DisplayName="Ignored Activities" sap:VirtualizedContainerService.HintSize="450,270" sap2010:WorkflowViewState.IdRef="Sequence_5">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <p:CvTypeIntoWithDescriptor DelayScreenshotAfterScroll="{x:Null}" DeselectAfter="{x:Null}" SendWindowMessages="{x:Null}" SimulateType="{x:Null}" Activate="True" ClickBeforeTyping="True" Descriptor="[&quot;Target: InputBox (131,29,130,14)&quot; +&#xD;&#xA;&quot;Anchor: Text 'Bank' (18,30,25,11)&quot;]" DesignTimeCacheId="76395706-3d83-40c3-b786-62e9f4bcb2a5" DesignTimeScaleFactor="1" DisplayName="CV Type Into - 'Inputbox'" EmptyField="True" sap:VirtualizedContainerService.HintSize="416,210" sap2010:WorkflowViewState.IdRef="CvTypeIntoWithDescriptor_1" InformativeScreenshot="dec63039ef143fa363ac19eca61195c8" NumberOfScrolls="2" ScrollDirection="None" Text="[Split(BankNazwa, &quot; &quot;c)(0)]" Version="V6">
+                    <p:CvTypeIntoWithDescriptor.DesignTimeDescriptor>
+                      <uc:CvDescriptor Id="8978b153-b2d5-41d6-80da-2a0100987a32">
+                        <uc:CvDescriptor.Anchors>
+                          <x:Array Type="uc:CvElementDescriptor">
+                            <uc:CvElementDescriptor CellExtraInfo="{x:Null}" DesignTimeArea="18, 30, 25, 11" ElementType="Text" Text="Bank" />
+                          </x:Array>
+                        </uc:CvDescriptor.Anchors>
+                        <uc:CvDescriptor.Target>
+                          <uc:CvElementDescriptor CellExtraInfo="{x:Null}" DesignTimeArea="131, 29, 130, 14" ElementType="InputBox" />
+                        </uc:CvDescriptor.Target>
+                      </uc:CvDescriptor>
+                    </p:CvTypeIntoWithDescriptor.DesignTimeDescriptor>
+                    <p:CvTypeIntoWithDescriptor.Target>
+                      <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Selector="{x:Null}" Id="dcbc0211-3839-40b4-9400-e4157272a21e">
+                        <ui:Target.TimeoutMS>
+                          <InArgument x:TypeArguments="x:Int32" />
+                        </ui:Target.TimeoutMS>
+                        <ui:Target.WaitForReady>
+                          <InArgument x:TypeArguments="ui:WaitForReady" />
+                        </ui:Target.WaitForReady>
+                      </ui:Target>
+                    </p:CvTypeIntoWithDescriptor.Target>
+                  </p:CvTypeIntoWithDescriptor>
+                </Sequence>
+              </ui:CommentOut.Body>
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+            </ui:CommentOut>
+            <p:CvSelectItemWithDescriptor DelayScreenshotAfterScroll="{x:Null}" DeselectAfter="{x:Null}" InRegion="{x:Null}" SendWindowMessages="{x:Null}" SimulateType="{x:Null}" Activate="True" ClickBeforeTyping="True" Descriptor="[&quot;Target: InputBox (131,44,130,14)&quot; +&#xA;&quot;Anchor: Text 'Konto' (17,46,30,10)&quot; +&#xA;&quot;Anchor: Text 'Bank' (18,30,25,11)&quot;]" DesignTimeCacheId="76395706-3d83-40c3-b786-62e9f4bcb2a5" DesignTimeScaleFactor="1" DisplayName="CV Dropdown Select - 'Konto'" EmptyField="False" sap:VirtualizedContainerService.HintSize="486,219" sap2010:WorkflowViewState.IdRef="CvSelectItemWithDescriptor_3" InformativeScreenshot="e3d3fa7ce73a91db9cdb92820979a477" NumberOfScrolls="2" ScrollDirection="None" Text="[Konto]" Version="V6">
+              <p:CvSelectItemWithDescriptor.DesignTimeDescriptor>
+                <uc:CvDescriptor Id="a0c789b2-eab4-4edf-b1f4-de2e6df2a3f8">
+                  <uc:CvDescriptor.Anchors>
+                    <x:Array Type="uc:CvElementDescriptor">
+                      <uc:CvElementDescriptor CellExtraInfo="{x:Null}" DesignTimeArea="17, 46, 30, 10" ElementType="Text" Text="Konto" />
+                      <uc:CvElementDescriptor CellExtraInfo="{x:Null}" DesignTimeArea="18, 30, 25, 11" ElementType="Text" Text="Bank" />
+                    </x:Array>
+                  </uc:CvDescriptor.Anchors>
+                  <uc:CvDescriptor.Target>
+                    <uc:CvElementDescriptor CellExtraInfo="{x:Null}" DesignTimeArea="131, 44, 130, 14" ElementType="InputBox" />
+                  </uc:CvDescriptor.Target>
+                </uc:CvDescriptor>
+              </p:CvSelectItemWithDescriptor.DesignTimeDescriptor>
+              <p:CvSelectItemWithDescriptor.Target>
+                <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Selector="{x:Null}" Id="eb0c424c-e622-4a9b-8ef3-af53a7d0398a">
+                  <ui:Target.TimeoutMS>
+                    <InArgument x:TypeArguments="x:Int32" />
+                  </ui:Target.TimeoutMS>
+                  <ui:Target.WaitForReady>
+                    <InArgument x:TypeArguments="ui:WaitForReady" />
+                  </ui:Target.WaitForReady>
+                </ui:Target>
+              </p:CvSelectItemWithDescriptor.Target>
+            </p:CvSelectItemWithDescriptor>
+            <p:CvSelectItemWithDescriptor DelayScreenshotAfterScroll="{x:Null}" DeselectAfter="{x:Null}" InRegion="{x:Null}" SendWindowMessages="{x:Null}" SimulateType="{x:Null}" Activate="True" ClickBeforeTyping="True" Descriptor="[&quot;Target: InputBox (130,59,130,14)&quot; +&#xA;&quot;Anchor: Text 'IBAN' (17,61,27,10)&quot;]" DesignTimeCacheId="76395706-3d83-40c3-b786-62e9f4bcb2a5" DesignTimeScaleFactor="1" DisplayName="CV Dropdown Select - 'IBAN'" EmptyField="False" sap:VirtualizedContainerService.HintSize="486,219" sap2010:WorkflowViewState.IdRef="CvSelectItemWithDescriptor_4" InformativeScreenshot="c62d2274e11c0097de89e4b1244f11f7" NumberOfScrolls="2" ScrollDirection="None" Text="[IBAN]" Version="V6">
+              <p:CvSelectItemWithDescriptor.DesignTimeDescriptor>
+                <uc:CvDescriptor Id="308ea1b7-b685-4194-b813-986ecfa4c1ef">
+                  <uc:CvDescriptor.Anchors>
+                    <x:Array Type="uc:CvElementDescriptor">
+                      <uc:CvElementDescriptor CellExtraInfo="{x:Null}" DesignTimeArea="17, 61, 27, 10" ElementType="Text" Text="IBAN" />
+                    </x:Array>
+                  </uc:CvDescriptor.Anchors>
+                  <uc:CvDescriptor.Target>
+                    <uc:CvElementDescriptor CellExtraInfo="{x:Null}" DesignTimeArea="130, 59, 130, 14" ElementType="InputBox" />
+                  </uc:CvDescriptor.Target>
+                </uc:CvDescriptor>
+              </p:CvSelectItemWithDescriptor.DesignTimeDescriptor>
+              <p:CvSelectItemWithDescriptor.Target>
+                <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Selector="{x:Null}" Id="eb0c424c-e622-4a9b-8ef3-af53a7d0398a">
+                  <ui:Target.TimeoutMS>
+                    <InArgument x:TypeArguments="x:Int32" />
+                  </ui:Target.TimeoutMS>
+                  <ui:Target.WaitForReady>
+                    <InArgument x:TypeArguments="ui:WaitForReady" />
+                  </ui:Target.WaitForReady>
+                </ui:Target>
+              </p:CvSelectItemWithDescriptor.Target>
+            </p:CvSelectItemWithDescriptor>
+            <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="486,57" sap2010:WorkflowViewState.IdRef="CommentOut_1">
+              <ui:CommentOut.Body>
+                <Sequence DisplayName="Ignored Activities" sap:VirtualizedContainerService.HintSize="450,270" sap2010:WorkflowViewState.IdRef="Sequence_2">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <p:CvSelectItemWithDescriptor DelayScreenshotAfterScroll="{x:Null}" DeselectAfter="{x:Null}" InRegion="{x:Null}" SendWindowMessages="{x:Null}" SimulateType="{x:Null}" Activate="True" ClickBeforeTyping="True" Descriptor="[&quot;Target: InputBox (130,74,130,14)&quot; +&#xA;&quot;Anchor: Text 'Kod BIC/SWIFT' (18,75,76,13)&quot;]" DesignTimeCacheId="76395706-3d83-40c3-b786-62e9f4bcb2a5" DesignTimeScaleFactor="1" DisplayName="CV Dropdown Select - 'Inputbox'" EmptyField="False" sap:VirtualizedContainerService.HintSize="416,210" sap2010:WorkflowViewState.IdRef="CvSelectItemWithDescriptor_6" InformativeScreenshot="1d2e2ba2720c3682f01f585558fe8e42" NumberOfScrolls="2" ScrollDirection="None" Version="V6">
+                    <p:CvSelectItemWithDescriptor.DesignTimeDescriptor>
+                      <uc:CvDescriptor Id="234b9d58-e3d7-4175-b2ae-c4eff606c470">
+                        <uc:CvDescriptor.Anchors>
+                          <x:Array Type="uc:CvElementDescriptor">
+                            <uc:CvElementDescriptor CellExtraInfo="{x:Null}" DesignTimeArea="18, 75, 76, 13" ElementType="Text" Text="Kod BIC/SWIFT" />
+                          </x:Array>
+                        </uc:CvDescriptor.Anchors>
+                        <uc:CvDescriptor.Target>
+                          <uc:CvElementDescriptor CellExtraInfo="{x:Null}" DesignTimeArea="130, 74, 130, 14" ElementType="InputBox" />
+                        </uc:CvDescriptor.Target>
+                      </uc:CvDescriptor>
+                    </p:CvSelectItemWithDescriptor.DesignTimeDescriptor>
+                    <p:CvSelectItemWithDescriptor.Target>
+                      <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Selector="{x:Null}" Id="a1316c0a-354b-4ef0-bf5b-876d5a401cb6">
+                        <ui:Target.TimeoutMS>
+                          <InArgument x:TypeArguments="x:Int32" />
+                        </ui:Target.TimeoutMS>
+                        <ui:Target.WaitForReady>
+                          <InArgument x:TypeArguments="ui:WaitForReady" />
+                        </ui:Target.WaitForReady>
+                      </ui:Target>
+                    </p:CvSelectItemWithDescriptor.Target>
+                  </p:CvSelectItemWithDescriptor>
+                </Sequence>
+              </ui:CommentOut.Body>
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+            </ui:CommentOut>
+            <p:CvSelectItemWithDescriptor DelayScreenshotAfterScroll="{x:Null}" DeselectAfter="{x:Null}" InRegion="{x:Null}" SendWindowMessages="{x:Null}" SimulateType="{x:Null}" Activate="True" ClickBeforeTyping="True" Descriptor="[&quot;Target: InputBox (130,89,130,15)&quot; +&#xA;&quot;Anchor: Text 'Konto KG' (17,91,46,10)&quot;]" DesignTimeCacheId="76395706-3d83-40c3-b786-62e9f4bcb2a5" DesignTimeScaleFactor="1" DisplayName="CV Dropdown Select - 'KontoKG'" EmptyField="False" sap:VirtualizedContainerService.HintSize="486,219" sap2010:WorkflowViewState.IdRef="CvSelectItemWithDescriptor_5" InformativeScreenshot="8fb09e0b12e786cef8f5bcefc4b3e592" NumberOfScrolls="2" ScrollDirection="None" Text="[KontoKG]" Version="V6">
+              <p:CvSelectItemWithDescriptor.DesignTimeDescriptor>
+                <uc:CvDescriptor Id="9bd7c27c-feff-4004-bc7c-22897b49051b">
+                  <uc:CvDescriptor.Anchors>
+                    <x:Array Type="uc:CvElementDescriptor">
+                      <uc:CvElementDescriptor CellExtraInfo="{x:Null}" DesignTimeArea="17, 91, 46, 10" ElementType="Text" Text="Konto KG" />
+                    </x:Array>
+                  </uc:CvDescriptor.Anchors>
+                  <uc:CvDescriptor.Target>
+                    <uc:CvElementDescriptor CellExtraInfo="{x:Null}" DesignTimeArea="130, 89, 130, 15" ElementType="InputBox" />
+                  </uc:CvDescriptor.Target>
+                </uc:CvDescriptor>
+              </p:CvSelectItemWithDescriptor.DesignTimeDescriptor>
+              <p:CvSelectItemWithDescriptor.Target>
+                <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Selector="{x:Null}" Id="a1316c0a-354b-4ef0-bf5b-876d5a401cb6">
+                  <ui:Target.TimeoutMS>
+                    <InArgument x:TypeArguments="x:Int32" />
+                  </ui:Target.TimeoutMS>
+                  <ui:Target.WaitForReady>
+                    <InArgument x:TypeArguments="ui:WaitForReady" />
+                  </ui:Target.WaitForReady>
+                </ui:Target>
+              </p:CvSelectItemWithDescriptor.Target>
+            </p:CvSelectItemWithDescriptor>
+            <p:CvClickWithDescriptor DelayBefore="{x:Null}" DelayMS="{x:Null}" DelayScreenshotAfterScroll="{x:Null}" SendWindowMessages="{x:Null}" SimulateClick="{x:Null}" ClickType="CLICK_SINGLE" Descriptor="[&quot;Target: Button (10,285,65,20)&quot; +&#xD;&#xA;&quot;Anchor: Text 'OK' (32,288,18,12)&quot;]" DesignTimeCacheId="76395706-3d83-40c3-b786-62e9f4bcb2a5" DesignTimeScaleFactor="1" DisplayName="CV Click - 'Button'" sap:VirtualizedContainerService.HintSize="486,210" sap2010:WorkflowViewState.IdRef="CvClickWithDescriptor_1" InformativeScreenshot="369005093d619c30644f5d8767337f09" KeyModifiers="None" MouseButton="BTN_LEFT" NumberOfScrolls="2" ScrollDirection="None" Version="V6">
+              <p:CvClickWithDescriptor.CursorPosition>
+                <ui:CursorPosition Position="Center">
+                  <ui:CursorPosition.OffsetX>
+                    <InArgument x:TypeArguments="x:Int32" />
+                  </ui:CursorPosition.OffsetX>
+                  <ui:CursorPosition.OffsetY>
+                    <InArgument x:TypeArguments="x:Int32" />
+                  </ui:CursorPosition.OffsetY>
+                </ui:CursorPosition>
+              </p:CvClickWithDescriptor.CursorPosition>
+              <p:CvClickWithDescriptor.DesignTimeDescriptor>
+                <uc:CvDescriptor Id="972b7907-6f4b-4a09-89c4-59fb1b974bf9">
+                  <uc:CvDescriptor.Anchors>
+                    <x:Array Type="uc:CvElementDescriptor">
+                      <uc:CvElementDescriptor CellExtraInfo="{x:Null}" DesignTimeArea="32, 288, 18, 12" ElementType="Text" Text="OK" />
+                    </x:Array>
+                  </uc:CvDescriptor.Anchors>
+                  <uc:CvDescriptor.Target>
+                    <uc:CvElementDescriptor CellExtraInfo="{x:Null}" DesignTimeArea="10, 285, 65, 20" ElementType="Button" />
+                  </uc:CvDescriptor.Target>
+                </uc:CvDescriptor>
+              </p:CvClickWithDescriptor.DesignTimeDescriptor>
+              <p:CvClickWithDescriptor.Target>
+                <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Selector="{x:Null}" Id="0291f4e6-a93c-4c9b-841c-c2b86e8786f1">
+                  <ui:Target.TimeoutMS>
+                    <InArgument x:TypeArguments="x:Int32" />
+                  </ui:Target.TimeoutMS>
+                  <ui:Target.WaitForReady>
+                    <InArgument x:TypeArguments="ui:WaitForReady" />
+                  </ui:Target.WaitForReady>
+                </ui:Target>
+              </p:CvClickWithDescriptor.Target>
+            </p:CvClickWithDescriptor>
+          </Sequence>
+        </ActivityAction>
+      </p:CVScope.Body>
+      <p:CVScope.DesignTimeCache>
+        <uc:CVCache CvUiElements="{x:Null}" OcrTexts="{x:Null}" DataSent="False" />
+      </p:CVScope.DesignTimeCache>
+      <p:CVScope.DesignTimeCacheContainer>
+        <uc:CvCacheContainer>
+          <uc:CvCacheContainer.Caches>
+            <scg:List x:TypeArguments="uc:CVCache" Capacity="1">
+              <uc:CVCache DataSent="False" DisplayName="Screen CV Dropdown Select - 'K (Main)" Id="76395706-3d83-40c3-b786-62e9f4bcb2a5" InformativeScreenshot="be5c7b0b8580fe57edafd278ea0fdc34" LogicalPosition="479, 237" OcrText="Kraj/region Stan konta KG Bank Waluta konta KG Konto IBAN Kod BIC/SWIFT Konto KG Nr Nazwa akresu Nr wyciągu bankowego Status Data wyciągu Bilans otwarcia B... OK Import Z pliku Utwórz nowe" Position="479, 237" ScreenshotGuid="40bcb497-d455-4a92-ac3d-ba63d47aa4e5" ServerVersion="24.10">
+                <uc:CVCache.CvAnchorRelations>
+                  <scg:List x:TypeArguments="uc:AnchorRelationInfo" Capacity="8">
+                    <uc:AnchorRelationInfo IsTargetText="False" Target="4">
+                      <uc:AnchorRelationInfo.Anchors>
+                        <x:Array Type="x:Int32">
+                          <x:Int32>5</x:Int32>
+                          <x:Int32>6</x:Int32>
+                          <x:Int32>7</x:Int32>
+                        </x:Array>
+                      </uc:AnchorRelationInfo.Anchors>
+                    </uc:AnchorRelationInfo>
+                    <uc:AnchorRelationInfo IsTargetText="False" Target="3">
+                      <uc:AnchorRelationInfo.Anchors>
+                        <x:Array Type="x:Int32">
+                          <x:Int32>1</x:Int32>
+                          <x:Int32>2</x:Int32>
+                          <x:Int32>3</x:Int32>
+                        </x:Array>
+                      </uc:AnchorRelationInfo.Anchors>
+                    </uc:AnchorRelationInfo>
+                    <uc:AnchorRelationInfo IsTargetText="False" Target="78">
+                      <uc:AnchorRelationInfo.Anchors>
+                        <x:Array Type="x:Int32">
+                          <x:Int32>4</x:Int32>
+                        </x:Array>
+                      </uc:AnchorRelationInfo.Anchors>
+                    </uc:AnchorRelationInfo>
+                    <uc:AnchorRelationInfo IsTargetText="False" Target="76">
+                      <uc:AnchorRelationInfo.Anchors>
+                        <x:Array Type="x:Int32">
+                          <x:Int32>8</x:Int32>
+                        </x:Array>
+                      </uc:AnchorRelationInfo.Anchors>
+                    </uc:AnchorRelationInfo>
+                    <uc:AnchorRelationInfo IsTargetText="False" Target="77">
+                      <uc:AnchorRelationInfo.Anchors>
+                        <x:Array Type="x:Int32">
+                          <x:Int32>9</x:Int32>
+                        </x:Array>
+                      </uc:AnchorRelationInfo.Anchors>
+                    </uc:AnchorRelationInfo>
+                    <uc:AnchorRelationInfo IsTargetText="False" Target="1">
+                      <uc:AnchorRelationInfo.Anchors>
+                        <x:Array Type="x:Int32">
+                          <x:Int32>12</x:Int32>
+                          <x:Int32>13</x:Int32>
+                        </x:Array>
+                      </uc:AnchorRelationInfo.Anchors>
+                    </uc:AnchorRelationInfo>
+                    <uc:AnchorRelationInfo IsTargetText="False" Target="75">
+                      <uc:AnchorRelationInfo.Anchors>
+                        <x:Array Type="x:Int32">
+                          <x:Int32>0</x:Int32>
+                        </x:Array>
+                      </uc:AnchorRelationInfo.Anchors>
+                    </uc:AnchorRelationInfo>
+                    <uc:AnchorRelationInfo IsTargetText="False" Target="0">
+                      <uc:AnchorRelationInfo.Anchors>
+                        <x:Array Type="x:Int32">
+                          <x:Int32>10</x:Int32>
+                          <x:Int32>11</x:Int32>
+                        </x:Array>
+                      </uc:AnchorRelationInfo.Anchors>
+                    </uc:AnchorRelationInfo>
+                  </scg:List>
+                </uc:CVCache.CvAnchorRelations>
+                <uc:CVCache.CvTables>
+                  <x:Array Type="uc:CvTableInfo">
+                    <uc:CvTableInfo>
+                      <uc:CvTableInfo.Columns>
+                        <x:Array Type="x:Int32">
+                          <x:Int32>4</x:Int32>
+                          <x:Int32>23</x:Int32>
+                          <x:Int32>93</x:Int32>
+                          <x:Int32>170</x:Int32>
+                          <x:Int32>291</x:Int32>
+                          <x:Int32>337</x:Int32>
+                          <x:Int32>415</x:Int32>
+                          <x:Int32>499</x:Int32>
+                          <x:Int32>521</x:Int32>
+                        </x:Array>
+                      </uc:CvTableInfo.Columns>
+                      <uc:CvTableInfo.Rows>
+                        <x:Array Type="x:Int32">
+                          <x:Int32>126</x:Int32>
+                          <x:Int32>145</x:Int32>
+                          <x:Int32>161</x:Int32>
+                          <x:Int32>177</x:Int32>
+                          <x:Int32>193</x:Int32>
+                          <x:Int32>209</x:Int32>
+                          <x:Int32>225</x:Int32>
+                          <x:Int32>242</x:Int32>
+                        </x:Array>
+                      </uc:CvTableInfo.Rows>
+                    </uc:CvTableInfo>
+                  </x:Array>
+                </uc:CVCache.CvTables>
+                <uc:CVCache.CvUiElements>
+                  <scg:List x:TypeArguments="uc:CvElementInfo" Capacity="128">
+                    <uc:CvElementInfo Category="InputBox" Description="Inputbox" Region="130, 74, 130, 14" />
+                    <uc:CvElementInfo Category="InputBox" Description="Inputbox" Region="130, 89, 130, 15" />
+                    <uc:CvElementInfo Category="Button" Description="Button" Region="330, 285, 102, 22" />
+                    <uc:CvElementInfo Category="InputBox" Description="Inputbox" Region="429, 13, 112, 15" />
+                    <uc:CvElementInfo Category="InputBox" Description="Inputbox" Region="430, 29, 111, 15" />
+                    <uc:CvElementInfo Category="Button" Description="Button" Region="10, 285, 65, 20" />
+                    <uc:CvElementInfo Category="Button" Description="Button" Region="436, 285, 102, 21" />
+                    <uc:CvElementInfo Category="ArrowButton" Description="ArrowButton" Region="506, 244, 16, 16" />
+                    <uc:CvElementInfo Category="ArrowButton" Description="ArrowButton" Region="524, 226, 16, 17" />
+                    <uc:CvElementInfo Category="ArrowButton" Description="ArrowButton" Region="524, 148, 16, 16" />
+                    <uc:CvElementInfo Category="ArrowButton" Description="ArrowButton" Region="246, 88, 15, 15" />
+                    <uc:CvElementInfo Category="ArrowButton" Description="ArrowButton" Region="26, 244, 15, 15" />
+                    <uc:CvElementInfo Category="Icon" Description="Icon" Region="263, 9, 18, 18" />
+                    <uc:CvElementInfo Category="ArrowButton" Description="ArrowButton" Region="523, 127, 14, 15" />
+                    <uc:CvElementInfo Category="Button" Description="Button" Region="264, 9, 17, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="4, 126, 19, 19" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="4, 145, 19, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="4, 161, 19, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="4, 177, 19, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="4, 193, 19, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="4, 209, 19, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="4, 225, 19, 17" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="23, 126, 70, 19" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="23, 145, 70, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="23, 161, 70, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="23, 177, 70, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="23, 193, 70, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="23, 209, 70, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="23, 225, 70, 17" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="93, 126, 77, 19" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="93, 145, 77, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="93, 161, 77, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="93, 177, 77, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="93, 193, 77, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="93, 209, 77, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="93, 225, 77, 17" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="170, 126, 121, 19" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="170, 145, 121, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="170, 161, 121, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="170, 177, 121, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="170, 193, 121, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="170, 209, 121, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="170, 225, 121, 17" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="291, 126, 46, 19" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="291, 145, 46, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="291, 161, 46, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="291, 177, 46, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="291, 193, 46, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="291, 209, 46, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="291, 225, 46, 17" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="337, 126, 78, 19" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="337, 145, 78, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="337, 161, 78, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="337, 177, 78, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="337, 193, 78, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="337, 209, 78, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="337, 225, 78, 17" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="415, 126, 84, 19" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="415, 145, 84, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="415, 161, 84, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="415, 177, 84, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="415, 193, 84, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="415, 209, 84, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="415, 225, 84, 17" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="499, 126, 22, 19" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="499, 145, 22, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="499, 161, 22, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="499, 177, 22, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="499, 193, 22, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="499, 209, 22, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="499, 225, 22, 17" />
+                    <uc:CvElementInfo Description="{x:Null}" Category="Button" Confidence="Runtime" Region="523, 127, 14, 14" />
+                    <uc:CvElementInfo Description="{x:Null}" Category="Icon" Confidence="Runtime" Region="523, 128, 13, 13" />
+                    <uc:CvElementInfo Description="{x:Null}" Category="CloseButton" Confidence="Runtime" Region="524, 128, 11, 11" />
+                    <uc:CvElementInfo Description="{x:Null}" Category="CheckBox" Confidence="Runtime" Region="523, 128, 14, 13" />
+                    <uc:CvElementInfo Category="InputBox" Description="Inputbox" Region="130, 13, 130, 15" />
+                    <uc:CvElementInfo Category="InputBox" Description="Inputbox" Region="131, 44, 130, 14" />
+                    <uc:CvElementInfo Category="InputBox" Description="Inputbox" Region="130, 59, 130, 14" />
+                    <uc:CvElementInfo Category="InputBox" Description="Inputbox" Region="131, 29, 130, 14" />
+                    <uc:CvElementInfo Category="ArrowButton" Description="ArrowButton" Region="246, 58, 14, 14" />
+                    <uc:CvElementInfo Category="ArrowButton" Description="ArrowButton" Region="247, 44, 13, 13" />
+                    <uc:CvElementInfo Category="ArrowButton" Description="ArrowButton" Region="247, 29, 14, 14" />
+                    <uc:CvElementInfo Category="ArrowButton" Description="ArrowButton" Region="246, 13, 15, 15" />
+                  </scg:List>
+                </uc:CVCache.CvUiElements>
+                <uc:CVCache.OcrTexts>
+                  <scg:List x:TypeArguments="uc:OcrTextInfo" Capacity="32">
+                    <uc:OcrTextInfo Region="17, 15, 53, 13" Text="Kraj/region" />
+                    <uc:OcrTextInfo Region="290, 16, 22, 10" Text="Stan" />
+                    <uc:OcrTextInfo Region="313, 15, 29, 11" Text="konta" />
+                    <uc:OcrTextInfo Region="342, 16, 16, 10" Text="KG" />
+                    <uc:OcrTextInfo Region="18, 30, 25, 11" Text="Bank" />
+                    <uc:OcrTextInfo Region="290, 30, 34, 11" Text="Waluta" />
+                    <uc:OcrTextInfo Region="324, 30, 29, 11" Text="konta" />
+                    <uc:OcrTextInfo Region="353, 31, 16, 10" Text="KG" />
+                    <uc:OcrTextInfo Region="17, 46, 30, 10" Text="Konto" />
+                    <uc:OcrTextInfo Region="17, 61, 27, 10" Text="IBAN" />
+                    <uc:OcrTextInfo Region="18, 75, 20, 11" Text="Kod" />
+                    <uc:OcrTextInfo Region="38, 75, 56, 13" Text="BIC/SWIFT" />
+                    <uc:OcrTextInfo Region="17, 91, 30, 10" Text="Konto" />
+                    <uc:OcrTextInfo Region="47, 91, 16, 10" Text="KG" />
+                    <uc:OcrTextInfo Region="28, 131, 14, 10" Text="Nr" />
+                    <uc:OcrTextInfo Region="99, 131, 30, 10" Text="Nazwa" />
+                    <uc:OcrTextInfo Region="130, 130, 34, 11" Text="akresu" />
+                    <uc:OcrTextInfo Region="177, 131, 14, 10" Text="Nr" />
+                    <uc:OcrTextInfo Region="191, 131, 40, 12" Text="wyciągu" />
+                    <uc:OcrTextInfo Region="232, 130, 57, 13" Text="bankowego" />
+                    <uc:OcrTextInfo Region="296, 131, 30, 10" Text="Status" />
+                    <uc:OcrTextInfo Region="344, 131, 22, 11" Text="Data" />
+                    <uc:OcrTextInfo Region="366, 131, 40, 12" Text="wyciągu" />
+                    <uc:OcrTextInfo Region="421, 130, 27, 11" Text="Bilans" />
+                    <uc:OcrTextInfo Region="448, 131, 41, 11" Text="otwarcia" />
+                    <uc:OcrTextInfo Region="506, 131, 14, 10" Text="B..." />
+                    <uc:OcrTextInfo Region="32, 288, 18, 12" Text="OK" />
+                    <uc:OcrTextInfo Region="348, 290, 34, 12" Text="Import" />
+                    <uc:OcrTextInfo Region="382, 291, 7, 9" Text="Z" />
+                    <uc:OcrTextInfo Region="389, 289, 25, 13" Text="pliku" />
+                    <uc:OcrTextInfo Region="456, 288, 35, 11" Text="Utwórz" />
+                    <uc:OcrTextInfo Region="491, 291, 28, 8" Text="nowe" />
+                  </scg:List>
+                </uc:CVCache.OcrTexts>
+              </uc:CVCache>
+            </scg:List>
+          </uc:CvCacheContainer.Caches>
+        </uc:CvCacheContainer>
+      </p:CVScope.DesignTimeCacheContainer>
+      <p:CVScope.OCREngine>
+        <ActivityFunc x:TypeArguments="sd:Image, scg:IEnumerable(scg:KeyValuePair(sd1:Rectangle, x:String))">
+          <ActivityFunc.Argument>
+            <DelegateInArgument x:TypeArguments="sd:Image" Name="Image" />
+          </ActivityFunc.Argument>
+          <p1:UiPathScreenOCR ApiKey="{x:Null}" Endpoint="{x:Null}" Output="{x:Null}" PredictionId="{x:Null}" Text="{x:Null}" UseAccents="{x:Null}" UseLocalServer="{x:Null}" ComputeSkewAngle="False" ExtractWords="True" sap:VirtualizedContainerService.HintSize="486,25" sap2010:WorkflowViewState.IdRef="UiPathScreenOCR_1" Image="[Image]" Language="en" NoopExecution="False" Profile="Screen" Scale="1" Timeout="100000" UseSeparateOcrProcess="True" />
+        </ActivityFunc>
+      </p:CVScope.OCREngine>
+      <p:CVScope.Target>
+        <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="1f6ebadd-8889-44fb-a4cc-8bde37e98661" InformativeScreenshot="67fac848ffb9e6fcc4fb1828f5d1286c" Selector="&lt;wnd app='sap business one.exe' cls='TMFrameClass' title='MLP - SAP Business One 10.0' /&gt;&lt;wnd aaname='Workspace' cls='TMMDIClientClass' /&gt;&lt;wnd cls='TMMDIChildClass' title='Wyciąg z konta - podsumowanie' /&gt;&lt;ctrl name='Wyciąg z konta - podsumowanie' role='client' /&gt;" WaitForReady="INTERACTIVE">
+          <ui:Target.TimeoutMS>
+            <InArgument x:TypeArguments="x:Int32" />
+          </ui:Target.TimeoutMS>
+        </ui:Target>
+      </p:CVScope.Target>
+      <p:CVScope.UseLocalServer>
+        <InArgument x:TypeArguments="x:Boolean" />
+      </p:CVScope.UseLocalServer>
+    </p:CVScope>
+  </Sequence>
+</Activity>

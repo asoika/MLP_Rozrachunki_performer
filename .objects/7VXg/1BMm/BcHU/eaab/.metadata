@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Anuluj",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "eaabiUI4hkqN7xwzP7MeMQ",
+  "Reference": "-QShQv1c1kOkvjbFYshpdg/eaabiUI4hkqN7xwzP7MeMQ",
+  "ParentRef": "-QShQv1c1kOkvjbFYshpdg/BcHUaSvYQE2TWGa4dAugjg",
+  "Created": "2026-12-10T11:54:14.3413238Z",
+  "Updated": "2026-12-10T11:54:14.3413238Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.3.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.7.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Banki",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "ilbvTaJH2EmBJXLfZ-azpw",
+  "Reference": "-QShQv1c1kOkvjbFYshpdg/ilbvTaJH2EmBJXLfZ-azpw",
+  "ParentRef": "-QShQv1c1kOkvjbFYshpdg/BcHUaSvYQE2TWGa4dAugjg",
+  "Created": "2026-12-10T11:54:43.7069482Z",
+  "Updated": "2026-12-10T11:54:43.7069482Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.3.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.7.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

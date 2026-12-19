@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Krajregion",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "0EZfgNkarU-3Q4SZRf7kTw",
+  "Reference": "-QShQv1c1kOkvjbFYshpdg/0EZfgNkarU-3Q4SZRf7kTw",
+  "ParentRef": "-QShQv1c1kOkvjbFYshpdg/pzPDzV6hUkSPWQ1nV1fIzA",
+  "Created": "2026-12-10T12:09:25.9387991Z",
+  "Updated": "2026-12-10T12:09:25.9387991Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.3.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.7.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

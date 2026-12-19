@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Bank",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "NuHM8rdJ2UmEv9ENCGvmjQ",
+  "Reference": "-QShQv1c1kOkvjbFYshpdg/NuHM8rdJ2UmEv9ENCGvmjQ",
+  "ParentRef": "-QShQv1c1kOkvjbFYshpdg/pzPDzV6hUkSPWQ1nV1fIzA",
+  "Created": "2026-12-10T12:10:23.0574473Z",
+  "Updated": "2026-12-10T12:10:23.0574473Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.3.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.7.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

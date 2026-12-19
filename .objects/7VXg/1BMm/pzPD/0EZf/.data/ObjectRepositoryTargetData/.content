@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="fxsR64jv7U2LmRGhAmrnWw" Reference="-QShQv1c1kOkvjbFYshpdg/0EZfgNkarU-3Q4SZRf7kTw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="49abbc09-b73e-447f-b72c-04461e4875da" CvElementArea="139, 44, 130, 15" CvType="InputBox" DesignTimeRectangle="616, 257, 132, 16" ElementType="InputBox" ElementVisibilityArgument="Interactive" Guid="a4b01532-6ccb-4b56-abab-59b3809b7374" IsResponsive="True" ScopeSelectorArgument="&lt;wnd app='sap business one.exe' cls='TMFrameClass' title='MLP - SAP Business One 10.0' /&gt;&lt;wnd aaname='Workspace' cls='TMMDIClientClass' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="49abbc09-b73e-447f-b72c-04461e4875da" CvTextArea="25, 46, 52, 13" CvTextArgument="Kraj/region" CvType="Text" DesignTimeRectangle="504, 260, 53, 13" ElementType="Text" Guid="350bcee4-a479-4796-8fdd-988905b34679" SearchSteps="CV" TargetType="ComputerVisionBased" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="88ff81b0826a51e25cdcb25416260fa3.jpg" xmlns="">0oIDyw00wZ0qSBZViuShGQw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">SelectItem</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

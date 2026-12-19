@@ -1,0 +1,1054 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="ProcessAccountStatement" VisualBasic.Settings="{x:Null}" sap2010:WorkflowViewState.IdRef="ProcessAccountStatement_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:p="http://schemas.uipath.com/workflow/activities/cv" xmlns:p1="http://schemas.uipath.com/workflow/activities/ocr" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Drawing;assembly=System.Drawing.Common" xmlns:sd1="clr-namespace:System.Drawing;assembly=System.Drawing.Primitives" xmlns:uc="clr-namespace:UiPath.CV;assembly=UiPath.CV" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.CV</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.CV.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>UiPath.CV.Activities.Interfaces</x:String>
+      <x:String>System.Activities.Runtime.Collections</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.CV</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.CV.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Testing.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="ProcessAccountStatement" sap:VirtualizedContainerService.HintSize="1052,1135" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <p:CVScope ContinueOnError="{x:Null}" DelayBefore="{x:Null}" ScopeId="{x:Null}" ScrollOffset="{x:Null}" Server="{x:Null}" CvMethod="ElementDetection, OCR" DesignTimeCacheId="7c136ee3-4cb4-48ef-bea5-eb75010abbee" DisplayName="CV Screen Scope 'TMMDIChildClass'" sap:VirtualizedContainerService.HintSize="450,1112" sap2010:WorkflowViewState.IdRef="CVScope_1" SendOnPremData="False" Version="V6">
+      <p:CVScope.Body>
+        <ActivityAction x:TypeArguments="x:Object">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="x:Object" Name="CVSessionData" />
+          </ActivityAction.Argument>
+          <Sequence DisplayName="Do" sap2010:WorkflowViewState.IdRef="Sequence_5">
+            <p:CvClickWithDescriptor DelayBefore="{x:Null}" DelayMS="{x:Null}" DelayScreenshotAfterScroll="{x:Null}" SendWindowMessages="{x:Null}" SimulateClick="{x:Null}" ClickType="CLICK_SINGLE" Descriptor="[&quot;Target: Button (1378,664,205,19)&quot; +&#xA;&quot;Anchor: Text 'Propozycja księg.' (1383,666,82,14)&quot;]" DesignTimeCacheId="7c136ee3-4cb4-48ef-bea5-eb75010abbee" DesignTimeScaleFactor="1" DisplayName="CV Click - 'Button'" sap:VirtualizedContainerService.HintSize="400,219" sap2010:WorkflowViewState.IdRef="CvClickWithDescriptor_1" InformativeScreenshot="630512d5e278fed3468c860980412822" KeyModifiers="None" MouseButton="BTN_LEFT" NumberOfScrolls="2" ScrollDirection="None" Version="V6">
+              <p:CvClickWithDescriptor.CursorPosition>
+                <ui:CursorPosition Position="Center">
+                  <ui:CursorPosition.OffsetX>
+                    <InArgument x:TypeArguments="x:Int32" />
+                  </ui:CursorPosition.OffsetX>
+                  <ui:CursorPosition.OffsetY>
+                    <InArgument x:TypeArguments="x:Int32" />
+                  </ui:CursorPosition.OffsetY>
+                </ui:CursorPosition>
+              </p:CvClickWithDescriptor.CursorPosition>
+              <p:CvClickWithDescriptor.DesignTimeDescriptor>
+                <uc:CvDescriptor Id="d1055734-14ba-4b43-960c-64913d8eaa52">
+                  <uc:CvDescriptor.Anchors>
+                    <x:Array Type="uc:CvElementDescriptor">
+                      <uc:CvElementDescriptor CellExtraInfo="{x:Null}" DesignTimeArea="1383, 666, 82, 14" ElementType="Text" Text="Propozycja księg." />
+                    </x:Array>
+                  </uc:CvDescriptor.Anchors>
+                  <uc:CvDescriptor.Target>
+                    <uc:CvElementDescriptor CellExtraInfo="{x:Null}" DesignTimeArea="1378, 664, 205, 19" ElementType="Button" />
+                  </uc:CvDescriptor.Target>
+                </uc:CvDescriptor>
+              </p:CvClickWithDescriptor.DesignTimeDescriptor>
+              <p:CvClickWithDescriptor.Target>
+                <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Selector="{x:Null}" Id="6804620b-a730-41d2-9a9d-7f6d8a8060c9">
+                  <ui:Target.TimeoutMS>
+                    <InArgument x:TypeArguments="x:Int32" />
+                  </ui:Target.TimeoutMS>
+                  <ui:Target.WaitForReady>
+                    <InArgument x:TypeArguments="ui:WaitForReady" />
+                  </ui:Target.WaitForReady>
+                </ui:Target>
+              </p:CvClickWithDescriptor.Target>
+            </p:CvClickWithDescriptor>
+            <p:CvClickWithDescriptor DelayBefore="{x:Null}" DelayMS="{x:Null}" DelayScreenshotAfterScroll="{x:Null}" SendWindowMessages="{x:Null}" SimulateClick="{x:Null}" ClickType="CLICK_SINGLE" Descriptor="[&quot;Target: Button (110,704,87,21)&quot; +&#xA;&quot;Anchor: Text 'Zamknij' (134,707,39,14)&quot;]" DesignTimeCacheId="7c136ee3-4cb4-48ef-bea5-eb75010abbee" DesignTimeScaleFactor="1" DisplayName="CV Click - 'Button'" sap:VirtualizedContainerService.HintSize="400,219" sap2010:WorkflowViewState.IdRef="CvClickWithDescriptor_2" InformativeScreenshot="f89f7f81f86ed353242006aa13714aed" KeyModifiers="None" MouseButton="BTN_LEFT" NumberOfScrolls="2" ScrollDirection="None" Version="V6">
+              <p:CvClickWithDescriptor.CursorPosition>
+                <ui:CursorPosition Position="Center">
+                  <ui:CursorPosition.OffsetX>
+                    <InArgument x:TypeArguments="x:Int32" />
+                  </ui:CursorPosition.OffsetX>
+                  <ui:CursorPosition.OffsetY>
+                    <InArgument x:TypeArguments="x:Int32" />
+                  </ui:CursorPosition.OffsetY>
+                </ui:CursorPosition>
+              </p:CvClickWithDescriptor.CursorPosition>
+              <p:CvClickWithDescriptor.DesignTimeDescriptor>
+                <uc:CvDescriptor Id="37e68e94-1c6b-46ab-ab30-bb81abf23069">
+                  <uc:CvDescriptor.Anchors>
+                    <x:Array Type="uc:CvElementDescriptor">
+                      <uc:CvElementDescriptor CellExtraInfo="{x:Null}" DesignTimeArea="134, 707, 39, 14" ElementType="Text" Text="Zamknij" />
+                    </x:Array>
+                  </uc:CvDescriptor.Anchors>
+                  <uc:CvDescriptor.Target>
+                    <uc:CvElementDescriptor CellExtraInfo="{x:Null}" DesignTimeArea="110, 704, 87, 21" ElementType="Button" />
+                  </uc:CvDescriptor.Target>
+                </uc:CvDescriptor>
+              </p:CvClickWithDescriptor.DesignTimeDescriptor>
+              <p:CvClickWithDescriptor.Target>
+                <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Selector="{x:Null}" Id="8613def8-085c-40dd-9a99-6344e49c222f">
+                  <ui:Target.TimeoutMS>
+                    <InArgument x:TypeArguments="x:Int32" />
+                  </ui:Target.TimeoutMS>
+                  <ui:Target.WaitForReady>
+                    <InArgument x:TypeArguments="ui:WaitForReady" />
+                  </ui:Target.WaitForReady>
+                </ui:Target>
+              </p:CvClickWithDescriptor.Target>
+            </p:CvClickWithDescriptor>
+            <Delay Duration="00:00:05" sap:VirtualizedContainerService.HintSize="400,123" sap2010:WorkflowViewState.IdRef="Delay_1" />
+            <p:CvClickWithDescriptor DelayBefore="{x:Null}" DelayMS="{x:Null}" DelayScreenshotAfterScroll="{x:Null}" SendWindowMessages="{x:Null}" SimulateClick="{x:Null}" ClickType="CLICK_SINGLE" Descriptor="[&quot;Target: Button (197,704,68,21)&quot; +&#xA;&quot;Anchor: Text 'Anuluj' (214,707,33,14)&quot;]" DesignTimeCacheId="7c136ee3-4cb4-48ef-bea5-eb75010abbee" DesignTimeScaleFactor="1" DisplayName="CV Click - 'Button'" sap:VirtualizedContainerService.HintSize="400,210" sap2010:WorkflowViewState.IdRef="CvClickWithDescriptor_3" InformativeScreenshot="8b0574eab1a4bd6e46f80cee613d9c0e" KeyModifiers="None" MouseButton="BTN_LEFT" NumberOfScrolls="2" ScrollDirection="None" Version="V6">
+              <p:CvClickWithDescriptor.CursorPosition>
+                <ui:CursorPosition Position="Center">
+                  <ui:CursorPosition.OffsetX>
+                    <InArgument x:TypeArguments="x:Int32" />
+                  </ui:CursorPosition.OffsetX>
+                  <ui:CursorPosition.OffsetY>
+                    <InArgument x:TypeArguments="x:Int32" />
+                  </ui:CursorPosition.OffsetY>
+                </ui:CursorPosition>
+              </p:CvClickWithDescriptor.CursorPosition>
+              <p:CvClickWithDescriptor.DesignTimeDescriptor>
+                <uc:CvDescriptor Id="c3928770-6360-4a04-bb12-2576d24423d1">
+                  <uc:CvDescriptor.Anchors>
+                    <x:Array Type="uc:CvElementDescriptor">
+                      <uc:CvElementDescriptor CellExtraInfo="{x:Null}" DesignTimeArea="214, 707, 33, 14" ElementType="Text" Text="Anuluj" />
+                    </x:Array>
+                  </uc:CvDescriptor.Anchors>
+                  <uc:CvDescriptor.Target>
+                    <uc:CvElementDescriptor CellExtraInfo="{x:Null}" DesignTimeArea="197, 704, 68, 21" ElementType="Button" />
+                  </uc:CvDescriptor.Target>
+                </uc:CvDescriptor>
+              </p:CvClickWithDescriptor.DesignTimeDescriptor>
+              <p:CvClickWithDescriptor.Target>
+                <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Selector="{x:Null}" Id="be6c845b-b204-4ff6-b52c-ecc76154c94b">
+                  <ui:Target.TimeoutMS>
+                    <InArgument x:TypeArguments="x:Int32" />
+                  </ui:Target.TimeoutMS>
+                  <ui:Target.WaitForReady>
+                    <InArgument x:TypeArguments="ui:WaitForReady" />
+                  </ui:Target.WaitForReady>
+                </ui:Target>
+              </p:CvClickWithDescriptor.Target>
+            </p:CvClickWithDescriptor>
+          </Sequence>
+        </ActivityAction>
+      </p:CVScope.Body>
+      <p:CVScope.DesignTimeCache>
+        <uc:CVCache CvUiElements="{x:Null}" OcrTexts="{x:Null}" DataSent="False" />
+      </p:CVScope.DesignTimeCache>
+      <p:CVScope.DesignTimeCacheContainer>
+        <uc:CvCacheContainer>
+          <uc:CvCacheContainer.Caches>
+            <scg:List x:TypeArguments="uc:CVCache" Capacity="1">
+              <uc:CVCache DataSent="False" DisplayName="Screen CV Click - 'Propozycja  (Main)" Id="7c136ee3-4cb4-48ef-bea5-eb75010abbee" InformativeScreenshot="5cfc4233834e7d34882cf965165d3f39" LogicalPosition="-3, 77" OcrText="Wyciąg Z konta - szczegóły _ X Nr wyciągu bankowego Nr 79 Waluta konta KG PLN Nazwa banku 149 MLP BIERUŃ WE Data wyciągu 01/12/26 Konto pośrednie 130-1-149 Konto bankowe 361050008610000091 Bilans otwarcia 0,00 PLN IBAN PL3610500086100000 Bilans zamknięcia 0,00 PLN Kod BIC/SWIFT Ráżnica 0,00 PLN Konto KG 110-1-14902011 /Niewybr Zewn. kod operacji Wew. kod op. Data pazycji wyciągu Data wymag. wyciągu ID KG/dok. Wn - Wal. PI. Ma - Wal. PI. Kwota upustu - waluta platności Kwota VAT - waluta platności Kwota razliczona 1 XX14A PL 149 XX14A 01/12/26 01/12/26 108.488,10 PLN 108.488,10 PLN S 2 BICCA PL PH 01/12/26 01/12/26 63.165,00 PLN P 3 BOCCA PL BOCCA 01/12/26 01/12/26 45.323,10 PLN (45.323,10) PLN I 4 01/12/26 01/12/26 5 01/12/26 01/12/26 Ilość pazycji Kwota Rogwiń wszystkie Zwiń wszystkie Przychodzące 1 108.488,10 PLN Wychodzące 2 108.488,10 PLN Propozycja księg. dlla nierozliczonych poz. Zapamiętaj dokum... Zamknij Anuluj" Position="-3, 77" ScreenshotGuid="c2787225-431a-4b92-aed2-46e5e4227494" ServerVersion="24.10">
+                <uc:CVCache.CvAnchorRelations>
+                  <scg:List x:TypeArguments="uc:AnchorRelationInfo" Capacity="32">
+                    <uc:AnchorRelationInfo IsTargetText="False" Target="19">
+                      <uc:AnchorRelationInfo.Anchors>
+                        <x:Array Type="x:Int32">
+                          <x:Int32>12</x:Int32>
+                          <x:Int32>13</x:Int32>
+                          <x:Int32>14</x:Int32>
+                        </x:Array>
+                      </uc:AnchorRelationInfo.Anchors>
+                    </uc:AnchorRelationInfo>
+                    <uc:AnchorRelationInfo IsTargetText="False" Target="12">
+                      <uc:AnchorRelationInfo.Anchors>
+                        <x:Array Type="x:Int32">
+                          <x:Int32>25</x:Int32>
+                          <x:Int32>26</x:Int32>
+                        </x:Array>
+                      </uc:AnchorRelationInfo.Anchors>
+                    </uc:AnchorRelationInfo>
+                    <uc:AnchorRelationInfo IsTargetText="False" Target="7">
+                      <uc:AnchorRelationInfo.Anchors>
+                        <x:Array Type="x:Int32">
+                          <x:Int32>37</x:Int32>
+                          <x:Int32>38</x:Int32>
+                        </x:Array>
+                      </uc:AnchorRelationInfo.Anchors>
+                    </uc:AnchorRelationInfo>
+                    <uc:AnchorRelationInfo IsTargetText="False" Target="11">
+                      <uc:AnchorRelationInfo.Anchors>
+                        <x:Array Type="x:Int32">
+                          <x:Int32>31</x:Int32>
+                          <x:Int32>32</x:Int32>
+                        </x:Array>
+                      </uc:AnchorRelationInfo.Anchors>
+                    </uc:AnchorRelationInfo>
+                    <uc:AnchorRelationInfo IsTargetText="False" Target="26">
+                      <uc:AnchorRelationInfo.Anchors>
+                        <x:Array Type="x:Int32">
+                          <x:Int32>43</x:Int32>
+                        </x:Array>
+                      </uc:AnchorRelationInfo.Anchors>
+                    </uc:AnchorRelationInfo>
+                    <uc:AnchorRelationInfo IsTargetText="False" Target="467">
+                      <uc:AnchorRelationInfo.Anchors>
+                        <x:Array Type="x:Int32">
+                          <x:Int32>10</x:Int32>
+                        </x:Array>
+                      </uc:AnchorRelationInfo.Anchors>
+                    </uc:AnchorRelationInfo>
+                    <uc:AnchorRelationInfo IsTargetText="False" Target="2">
+                      <uc:AnchorRelationInfo.Anchors>
+                        <x:Array Type="x:Int32">
+                          <x:Int32>22</x:Int32>
+                          <x:Int32>23</x:Int32>
+                        </x:Array>
+                      </uc:AnchorRelationInfo.Anchors>
+                    </uc:AnchorRelationInfo>
+                    <uc:AnchorRelationInfo IsTargetText="False" Target="43">
+                      <uc:AnchorRelationInfo.Anchors>
+                        <x:Array Type="x:Int32">
+                          <x:Int32>135</x:Int32>
+                          <x:Int32>136</x:Int32>
+                        </x:Array>
+                      </uc:AnchorRelationInfo.Anchors>
+                    </uc:AnchorRelationInfo>
+                    <uc:AnchorRelationInfo IsTargetText="False" Target="37">
+                      <uc:AnchorRelationInfo.Anchors>
+                        <x:Array Type="x:Int32">
+                          <x:Int32>131</x:Int32>
+                          <x:Int32>132</x:Int32>
+                        </x:Array>
+                      </uc:AnchorRelationInfo.Anchors>
+                    </uc:AnchorRelationInfo>
+                    <uc:AnchorRelationInfo IsTargetText="False" Target="468">
+                      <uc:AnchorRelationInfo.Anchors>
+                        <x:Array Type="x:Int32">
+                          <x:Int32>7</x:Int32>
+                          <x:Int32>8</x:Int32>
+                          <x:Int32>9</x:Int32>
+                        </x:Array>
+                      </uc:AnchorRelationInfo.Anchors>
+                    </uc:AnchorRelationInfo>
+                    <uc:AnchorRelationInfo IsTargetText="False" Target="6">
+                      <uc:AnchorRelationInfo.Anchors>
+                        <x:Array Type="x:Int32">
+                          <x:Int32>28</x:Int32>
+                          <x:Int32>29</x:Int32>
+                        </x:Array>
+                      </uc:AnchorRelationInfo.Anchors>
+                    </uc:AnchorRelationInfo>
+                    <uc:AnchorRelationInfo IsTargetText="False" Target="18">
+                      <uc:AnchorRelationInfo.Anchors>
+                        <x:Array Type="x:Int32">
+                          <x:Int32>46</x:Int32>
+                          <x:Int32>47</x:Int32>
+                        </x:Array>
+                      </uc:AnchorRelationInfo.Anchors>
+                    </uc:AnchorRelationInfo>
+                    <uc:AnchorRelationInfo IsTargetText="False" Target="17">
+                      <uc:AnchorRelationInfo.Anchors>
+                        <x:Array Type="x:Int32">
+                          <x:Int32>16</x:Int32>
+                          <x:Int32>17</x:Int32>
+                        </x:Array>
+                      </uc:AnchorRelationInfo.Anchors>
+                    </uc:AnchorRelationInfo>
+                    <uc:AnchorRelationInfo IsTargetText="False" Target="3">
+                      <uc:AnchorRelationInfo.Anchors>
+                        <x:Array Type="x:Int32">
+                          <x:Int32>35</x:Int32>
+                        </x:Array>
+                      </uc:AnchorRelationInfo.Anchors>
+                    </uc:AnchorRelationInfo>
+                    <uc:AnchorRelationInfo IsTargetText="False" Target="1">
+                      <uc:AnchorRelationInfo.Anchors>
+                        <x:Array Type="x:Int32">
+                          <x:Int32>41</x:Int32>
+                          <x:Int32>42</x:Int32>
+                        </x:Array>
+                      </uc:AnchorRelationInfo.Anchors>
+                    </uc:AnchorRelationInfo>
+                    <uc:AnchorRelationInfo IsTargetText="False" Target="13">
+                      <uc:AnchorRelationInfo.Anchors>
+                        <x:Array Type="x:Int32">
+                          <x:Int32>133</x:Int32>
+                        </x:Array>
+                      </uc:AnchorRelationInfo.Anchors>
+                    </uc:AnchorRelationInfo>
+                    <uc:AnchorRelationInfo IsTargetText="False" Target="4">
+                      <uc:AnchorRelationInfo.Anchors>
+                        <x:Array Type="x:Int32">
+                          <x:Int32>129</x:Int32>
+                        </x:Array>
+                      </uc:AnchorRelationInfo.Anchors>
+                    </uc:AnchorRelationInfo>
+                  </scg:List>
+                </uc:CVCache.CvAnchorRelations>
+                <uc:CVCache.CvTables>
+                  <x:Array Type="uc:CvTableInfo">
+                    <uc:CvTableInfo>
+                      <uc:CvTableInfo.Columns>
+                        <x:Array Type="x:Int32">
+                          <x:Int32>12</x:Int32>
+                          <x:Int32>32</x:Int32>
+                          <x:Int32>109</x:Int32>
+                          <x:Int32>132</x:Int32>
+                          <x:Int32>230</x:Int32>
+                          <x:Int32>311</x:Int32>
+                          <x:Int32>429</x:Int32>
+                          <x:Int32>554</x:Int32>
+                          <x:Int32>969</x:Int32>
+                          <x:Int32>1053</x:Int32>
+                          <x:Int32>1134</x:Int32>
+                          <x:Int32>1301</x:Int32>
+                          <x:Int32>1457</x:Int32>
+                          <x:Int32>1555</x:Int32>
+                          <x:Int32>1565</x:Int32>
+                        </x:Array>
+                      </uc:CvTableInfo.Columns>
+                      <uc:CvTableInfo.Rows>
+                        <x:Array Type="x:Int32">
+                          <x:Int32>147</x:Int32>
+                          <x:Int32>163</x:Int32>
+                          <x:Int32>178</x:Int32>
+                          <x:Int32>195</x:Int32>
+                          <x:Int32>210</x:Int32>
+                          <x:Int32>228</x:Int32>
+                          <x:Int32>243</x:Int32>
+                          <x:Int32>260</x:Int32>
+                          <x:Int32>275</x:Int32>
+                          <x:Int32>291</x:Int32>
+                          <x:Int32>308</x:Int32>
+                          <x:Int32>324</x:Int32>
+                          <x:Int32>340</x:Int32>
+                          <x:Int32>356</x:Int32>
+                          <x:Int32>372</x:Int32>
+                          <x:Int32>388</x:Int32>
+                          <x:Int32>404</x:Int32>
+                          <x:Int32>420</x:Int32>
+                          <x:Int32>436</x:Int32>
+                          <x:Int32>452</x:Int32>
+                          <x:Int32>468</x:Int32>
+                          <x:Int32>484</x:Int32>
+                          <x:Int32>499</x:Int32>
+                          <x:Int32>515</x:Int32>
+                          <x:Int32>531</x:Int32>
+                          <x:Int32>548</x:Int32>
+                          <x:Int32>563</x:Int32>
+                          <x:Int32>579</x:Int32>
+                          <x:Int32>595</x:Int32>
+                          <x:Int32>612</x:Int32>
+                        </x:Array>
+                      </uc:CvTableInfo.Rows>
+                    </uc:CvTableInfo>
+                  </x:Array>
+                </uc:CVCache.CvTables>
+                <uc:CVCache.CvUiElements>
+                  <scg:List x:TypeArguments="uc:CvElementInfo" Capacity="512">
+                    <uc:CvElementInfo Category="Button" Description="Button" Region="110, 704, 87, 21" />
+                    <uc:CvElementInfo Category="InputBox" Description="Inputbox" Region="142, 94, 97, 16" />
+                    <uc:CvElementInfo Category="InputBox" Description="Inputbox" Region="364, 49, 93, 16" />
+                    <uc:CvElementInfo Category="InputBox" Description="Inputbox" Region="143, 80, 97, 14" />
+                    <uc:CvElementInfo Category="InputBox" Description="Inputbox" Region="95, 651, 81, 15" />
+                    <uc:CvElementInfo Category="Button" Description="Button" Region="197, 704, 68, 21" />
+                    <uc:CvElementInfo Category="InputBox" Description="Inputbox" Region="143, 64, 96, 16" />
+                    <uc:CvElementInfo Category="InputBox" Description="Inputbox" Region="365, 79, 92, 16" />
+                    <uc:CvElementInfo Category="CheckBox" Description="Checkbox" Region="65, 214, 15, 14" />
+                    <uc:CvElementInfo Category="CheckBox" Description="Checkbox" Region="65, 198, 14, 14" />
+                    <uc:CvElementInfo Category="CheckBox" Description="Checkbox" Region="65, 166, 14, 14" />
+                    <uc:CvElementInfo Category="InputBox" Description="Inputbox" Region="364, 64, 92, 16" />
+                    <uc:CvElementInfo Category="InputBox" Description="Inputbox" Region="1473, 48, 112, 16" />
+                    <uc:CvElementInfo Category="InputBox" Description="Inputbox" Region="95, 666, 81, 16" />
+                    <uc:CvElementInfo Category="Button" Description="Button" Region="1379, 639, 103, 19" />
+                    <uc:CvElementInfo Category="CheckBox" Description="Checkbox" Region="64, 230, 15, 15" />
+                    <uc:CvElementInfo Category="CheckBox" Description="Checkbox" Region="65, 182, 15, 14" />
+                    <uc:CvElementInfo Category="InputBox" Description="Inputbox" Region="143, 48, 97, 17" />
+                    <uc:CvElementInfo Category="InputBox" Description="Inputbox" Region="143, 109, 96, 15" />
+                    <uc:CvElementInfo Category="InputBox" Description="Inputbox" Region="1473, 33, 112, 16" />
+                    <uc:CvElementInfo Category="ArrowButton" Description="ArrowButton" Region="1548, 613, 18, 17" />
+                    <uc:CvElementInfo Category="MaximizeButton" Description="MaximizeButton" Region="1550, 6, 18, 19" />
+                    <uc:CvElementInfo Category="CloseButton" Description="CloseButton" Region="1573, 7, 17, 17" />
+                    <uc:CvElementInfo Category="MinimizeButton" Description="MinimizeButton" Region="1528, 9, 20, 17" />
+                    <uc:CvElementInfo Category="Button" Description="Button" Region="1481, 639, 103, 19" />
+                    <uc:CvElementInfo Category="ArrowButton" Description="ArrowButton" Region="218, 213, 15, 15" />
+                    <uc:CvElementInfo Category="InputBox" Description="Inputbox" Region="364, 94, 92, 15" />
+                    <uc:CvElementInfo Category="Icon" Description="Icon" Region="125, 65, 16, 14" />
+                    <uc:CvElementInfo Category="Icon" Description="Icon" Region="1450, 48, 17, 15" />
+                    <uc:CvElementInfo Category="ArrowButton" Description="ArrowButton" Region="298, 213, 14, 14" />
+                    <uc:CvElementInfo Category="ArrowButton" Description="ArrowButton" Region="1566, 596, 18, 17" />
+                    <uc:CvElementInfo Category="Button" Description="Button" Region="13, 704, 97, 22" />
+                    <uc:CvElementInfo Category="ArrowButton" Description="ArrowButton" Region="134, 614, 17, 17" />
+                    <uc:CvElementInfo Category="ArrowButton" Description="ArrowButton" Region="218, 229, 15, 15" />
+                    <uc:CvElementInfo Category="ArrowButton" Description="ArrowButton" Region="298, 229, 14, 14" />
+                    <uc:CvElementInfo Category="Icon" Description="Icon" Region="125, 108, 16, 15" />
+                    <uc:CvElementInfo Category="ArrowButton" Description="ArrowButton" Region="218, 181, 14, 14" />
+                    <uc:CvElementInfo Category="InputBox" Description="Inputbox" Region="175, 651, 90, 16" />
+                    <uc:CvElementInfo Category="ArrowButton" Description="ArrowButton" Region="298, 181, 15, 15" />
+                    <uc:CvElementInfo Category="ArrowButton" Description="ArrowButton" Region="1566, 165, 17, 17" />
+                    <uc:CvElementInfo Category="Icon" Description="Icon" Region="144, 34, 13, 14" />
+                    <uc:CvElementInfo Category="Button" Description="Button" Region="1378, 664, 205, 19" />
+                    <uc:CvElementInfo Category="Icon" Description="Icon" Region="222, 33, 15, 15" />
+                    <uc:CvElementInfo Category="InputBox" Description="Inputbox" Region="175, 666, 90, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="12, 147, 20, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="12, 163, 20, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="12, 178, 20, 17" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="12, 195, 20, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="12, 210, 20, 18" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="12, 228, 20, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="12, 243, 20, 17" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="12, 260, 20, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="12, 275, 20, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="12, 291, 20, 17" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="12, 308, 20, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="12, 324, 20, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="12, 340, 20, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="12, 356, 20, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="12, 372, 20, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="12, 388, 20, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="12, 404, 20, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="12, 420, 20, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="12, 436, 20, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="12, 452, 20, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="12, 468, 20, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="12, 484, 20, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="12, 499, 20, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="12, 515, 20, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="12, 531, 20, 17" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="12, 548, 20, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="12, 563, 20, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="12, 579, 20, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="12, 595, 20, 17" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="32, 147, 77, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="32, 163, 77, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="32, 178, 77, 17" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="32, 195, 77, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="32, 210, 77, 18" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="32, 228, 77, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="32, 243, 77, 17" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="32, 260, 77, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="32, 275, 77, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="32, 291, 77, 17" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="32, 308, 77, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="32, 324, 77, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="32, 340, 77, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="32, 356, 77, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="32, 372, 77, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="32, 388, 77, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="32, 404, 77, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="32, 420, 77, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="32, 436, 77, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="32, 452, 77, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="32, 468, 77, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="32, 484, 77, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="32, 499, 77, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="32, 515, 77, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="32, 531, 77, 17" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="32, 548, 77, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="32, 563, 77, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="32, 579, 77, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="32, 595, 77, 17" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="109, 147, 23, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="109, 163, 23, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="109, 178, 23, 17" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="109, 195, 23, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="109, 210, 23, 18" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="109, 228, 23, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="109, 243, 23, 17" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="109, 260, 23, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="109, 275, 23, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="109, 291, 23, 17" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="109, 308, 23, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="109, 324, 23, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="109, 340, 23, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="109, 356, 23, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="109, 372, 23, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="109, 388, 23, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="109, 404, 23, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="109, 420, 23, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="109, 436, 23, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="109, 452, 23, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="109, 468, 23, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="109, 484, 23, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="109, 499, 23, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="109, 515, 23, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="109, 531, 23, 17" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="109, 548, 23, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="109, 563, 23, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="109, 579, 23, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="109, 595, 23, 17" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="132, 147, 98, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="132, 163, 98, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="132, 178, 98, 17" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="132, 195, 98, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="132, 210, 98, 18" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="132, 228, 98, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="132, 243, 98, 17" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="132, 260, 98, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="132, 275, 98, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="132, 291, 98, 17" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="132, 308, 98, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="132, 324, 98, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="132, 340, 98, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="132, 356, 98, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="132, 372, 98, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="132, 388, 98, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="132, 404, 98, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="132, 420, 98, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="132, 436, 98, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="132, 452, 98, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="132, 468, 98, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="132, 484, 98, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="132, 499, 98, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="132, 515, 98, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="132, 531, 98, 17" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="132, 548, 98, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="132, 563, 98, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="132, 579, 98, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="132, 595, 98, 17" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="230, 147, 81, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="230, 163, 81, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="230, 178, 81, 17" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="230, 195, 81, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="230, 210, 81, 18" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="230, 228, 81, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="230, 243, 81, 17" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="230, 260, 81, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="230, 275, 81, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="230, 291, 81, 17" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="230, 308, 81, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="230, 324, 81, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="230, 340, 81, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="230, 356, 81, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="230, 372, 81, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="230, 388, 81, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="230, 404, 81, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="230, 420, 81, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="230, 436, 81, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="230, 452, 81, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="230, 468, 81, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="230, 484, 81, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="230, 499, 81, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="230, 515, 81, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="230, 531, 81, 17" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="230, 548, 81, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="230, 563, 81, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="230, 579, 81, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="230, 595, 81, 17" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="311, 147, 118, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="311, 163, 118, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="311, 178, 118, 17" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="311, 195, 118, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="311, 210, 118, 18" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="311, 228, 118, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="311, 243, 118, 17" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="311, 260, 118, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="311, 275, 118, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="311, 291, 118, 17" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="311, 308, 118, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="311, 324, 118, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="311, 340, 118, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="311, 356, 118, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="311, 372, 118, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="311, 388, 118, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="311, 404, 118, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="311, 420, 118, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="311, 436, 118, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="311, 452, 118, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="311, 468, 118, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="311, 484, 118, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="311, 499, 118, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="311, 515, 118, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="311, 531, 118, 17" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="311, 548, 118, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="311, 563, 118, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="311, 579, 118, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="311, 595, 118, 17" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="429, 147, 125, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="429, 163, 125, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="429, 178, 125, 17" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="429, 195, 125, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="429, 210, 125, 18" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="429, 228, 125, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="429, 243, 125, 17" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="429, 260, 125, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="429, 275, 125, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="429, 291, 125, 17" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="429, 308, 125, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="429, 324, 125, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="429, 340, 125, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="429, 356, 125, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="429, 372, 125, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="429, 388, 125, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="429, 404, 125, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="429, 420, 125, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="429, 436, 125, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="429, 452, 125, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="429, 468, 125, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="429, 484, 125, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="429, 499, 125, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="429, 515, 125, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="429, 531, 125, 17" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="429, 548, 125, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="429, 563, 125, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="429, 579, 125, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="429, 595, 125, 17" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="554, 147, 415, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="554, 163, 415, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="554, 178, 415, 17" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="554, 195, 415, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="554, 210, 415, 18" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="554, 228, 415, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="554, 243, 415, 17" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="554, 260, 415, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="554, 275, 415, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="554, 291, 415, 17" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="554, 308, 415, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="554, 324, 415, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="554, 340, 415, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="554, 356, 415, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="554, 372, 415, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="554, 388, 415, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="554, 404, 415, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="554, 420, 415, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="554, 436, 415, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="554, 452, 415, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="554, 468, 415, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="554, 484, 415, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="554, 499, 415, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="554, 515, 415, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="554, 531, 415, 17" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="554, 548, 415, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="554, 563, 415, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="554, 579, 415, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="554, 595, 415, 17" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="969, 147, 84, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="969, 163, 84, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="969, 178, 84, 17" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="969, 195, 84, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="969, 210, 84, 18" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="969, 228, 84, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="969, 243, 84, 17" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="969, 260, 84, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="969, 275, 84, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="969, 291, 84, 17" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="969, 308, 84, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="969, 324, 84, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="969, 340, 84, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="969, 356, 84, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="969, 372, 84, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="969, 388, 84, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="969, 404, 84, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="969, 420, 84, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="969, 436, 84, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="969, 452, 84, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="969, 468, 84, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="969, 484, 84, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="969, 499, 84, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="969, 515, 84, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="969, 531, 84, 17" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="969, 548, 84, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="969, 563, 84, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="969, 579, 84, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="969, 595, 84, 17" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1053, 147, 81, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1053, 163, 81, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1053, 178, 81, 17" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1053, 195, 81, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1053, 210, 81, 18" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1053, 228, 81, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1053, 243, 81, 17" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1053, 260, 81, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1053, 275, 81, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1053, 291, 81, 17" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1053, 308, 81, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1053, 324, 81, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1053, 340, 81, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1053, 356, 81, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1053, 372, 81, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1053, 388, 81, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1053, 404, 81, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1053, 420, 81, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1053, 436, 81, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1053, 452, 81, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1053, 468, 81, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1053, 484, 81, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1053, 499, 81, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1053, 515, 81, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1053, 531, 81, 17" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1053, 548, 81, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1053, 563, 81, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1053, 579, 81, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1053, 595, 81, 17" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1134, 147, 167, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1134, 163, 167, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1134, 178, 167, 17" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1134, 195, 167, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1134, 210, 167, 18" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1134, 228, 167, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1134, 243, 167, 17" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1134, 260, 167, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1134, 275, 167, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1134, 291, 167, 17" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1134, 308, 167, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1134, 324, 167, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1134, 340, 167, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1134, 356, 167, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1134, 372, 167, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1134, 388, 167, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1134, 404, 167, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1134, 420, 167, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1134, 436, 167, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1134, 452, 167, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1134, 468, 167, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1134, 484, 167, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1134, 499, 167, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1134, 515, 167, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1134, 531, 167, 17" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1134, 548, 167, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1134, 563, 167, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1134, 579, 167, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1134, 595, 167, 17" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1301, 147, 156, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1301, 163, 156, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1301, 178, 156, 17" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1301, 195, 156, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1301, 210, 156, 18" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1301, 228, 156, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1301, 243, 156, 17" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1301, 260, 156, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1301, 275, 156, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1301, 291, 156, 17" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1301, 308, 156, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1301, 324, 156, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1301, 340, 156, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1301, 356, 156, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1301, 372, 156, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1301, 388, 156, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1301, 404, 156, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1301, 420, 156, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1301, 436, 156, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1301, 452, 156, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1301, 468, 156, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1301, 484, 156, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1301, 499, 156, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1301, 515, 156, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1301, 531, 156, 17" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1301, 548, 156, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1301, 563, 156, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1301, 579, 156, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1301, 595, 156, 17" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1457, 147, 98, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1457, 163, 98, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1457, 178, 98, 17" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1457, 195, 98, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1457, 210, 98, 18" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1457, 228, 98, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1457, 243, 98, 17" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1457, 260, 98, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1457, 275, 98, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1457, 291, 98, 17" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1457, 308, 98, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1457, 324, 98, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1457, 340, 98, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1457, 356, 98, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1457, 372, 98, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1457, 388, 98, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1457, 404, 98, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1457, 420, 98, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1457, 436, 98, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1457, 452, 98, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1457, 468, 98, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1457, 484, 98, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1457, 499, 98, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1457, 515, 98, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1457, 531, 98, 17" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1457, 548, 98, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1457, 563, 98, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1457, 579, 98, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1457, 595, 98, 17" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1555, 147, 10, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1555, 163, 10, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1555, 178, 10, 17" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1555, 195, 10, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1555, 210, 10, 18" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1555, 228, 10, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1555, 243, 10, 17" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1555, 260, 10, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1555, 275, 10, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1555, 291, 10, 17" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1555, 308, 10, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1555, 324, 10, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1555, 340, 10, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1555, 356, 10, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1555, 372, 10, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1555, 388, 10, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1555, 404, 10, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1555, 420, 10, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1555, 436, 10, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1555, 452, 10, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1555, 468, 10, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1555, 484, 10, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1555, 499, 10, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1555, 515, 10, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1555, 531, 10, 17" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1555, 548, 10, 15" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1555, 563, 10, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1555, 579, 10, 16" />
+                    <uc:CvElementInfo Category="Cell" Description="Cell" Region="1555, 595, 10, 17" />
+                    <uc:CvElementInfo Description="{x:Null}" Category="Icon" Confidence="Runtime" Region="1565, 149, 15, 15" />
+                    <uc:CvElementInfo Description="{x:Null}" Category="Button" Confidence="Runtime" Region="1565, 148, 16, 16" />
+                    <uc:CvElementInfo Description="{x:Null}" Category="ArrowButton" Confidence="Runtime" Region="1565, 148, 17, 17" />
+                    <uc:CvElementInfo Description="{x:Null}" Category="Icon" Confidence="Runtime" Region="442, 35, 14, 14" />
+                    <uc:CvElementInfo Description="{x:Null}" Category="Button" Confidence="Runtime" Region="175, 666, 91, 16" />
+                    <uc:CvElementInfo Description="{x:Null}" Category="Icon" Confidence="Runtime" Region="13, 705, 16, 20" />
+                    <uc:CvElementInfo Description="{x:Null}" Category="ArrowButton" Confidence="Runtime" Region="112, 198, 13, 15" />
+                    <uc:CvElementInfo Description="{x:Null}" Category="CloseButton" Confidence="Runtime" Region="443, 35, 14, 13" />
+                    <uc:CvElementInfo Description="{x:Null}" Category="Icon" Confidence="Runtime" Region="1556, 166, 12, 14" />
+                    <uc:CvElementInfo Description="{x:Null}" Category="Button" Confidence="Runtime" Region="1567, 165, 17, 17" />
+                    <uc:CvElementInfo Description="{x:Null}" Category="Button" Confidence="Runtime" Region="222, 33, 15, 16" />
+                    <uc:CvElementInfo Description="{x:Null}" Category="CheckBox" Confidence="Runtime" Region="222, 33, 15, 15" />
+                    <uc:CvElementInfo Description="{x:Null}" Category="ArrowButton" Confidence="Runtime" Region="111, 166, 14, 15" />
+                    <uc:CvElementInfo Description="{x:Null}" Category="InputBox" Confidence="Runtime" Region="11, 108, 132, 17" />
+                    <uc:CvElementInfo Description="{x:Null}" Category="Icon" Confidence="Runtime" Region="1558, 183, 10, 12" />
+                    <uc:CvElementInfo Description="{x:Null}" Category="CloseButton" Confidence="Runtime" Region="222, 34, 14, 15" />
+                    <uc:CvElementInfo Description="{x:Null}" Category="CheckBox" Confidence="Runtime" Region="1565, 149, 15, 15" />
+                    <uc:CvElementInfo Category="InputBox" Description="Inputbox" Region="364, 33, 92, 16" />
+                    <uc:CvElementInfo Category="InputBox" Description="Inputbox" Region="143, 33, 94, 16" />
+                    <uc:CvElementInfo Description="{x:Null}" Category="ArrowButton" Confidence="Runtime" Region="222, 33, 15, 15" />
+                    <uc:CvElementInfo Description="{x:Null}" Category="ArrowButton" Confidence="Runtime" Region="442, 35, 14, 14" />
+                  </scg:List>
+                </uc:CVCache.CvUiElements>
+                <uc:CVCache.OcrTexts>
+                  <scg:List x:TypeArguments="uc:OcrTextInfo" Capacity="146">
+                    <uc:OcrTextInfo Region="11, 10, 42, 16" Text="Wyciąg" />
+                    <uc:OcrTextInfo Region="53, 12, 9, 11" Text="Z" />
+                    <uc:OcrTextInfo Region="61, 10, 32, 12" Text="konta" />
+                    <uc:OcrTextInfo Region="95, 11, 6, 12" Text="-" />
+                    <uc:OcrTextInfo Region="102, 10, 53, 16" Text="szczegóły" />
+                    <uc:OcrTextInfo Region="1529, 8, 16, 15" Text="_" />
+                    <uc:OcrTextInfo Region="1575, 8, 13, 13" Text="X" />
+                    <uc:OcrTextInfo Region="12, 36, 14, 10" Text="Nr" />
+                    <uc:OcrTextInfo Region="26, 36, 40, 12" Text="wyciągu" />
+                    <uc:OcrTextInfo Region="67, 35, 57, 13" Text="bankowego" />
+                    <uc:OcrTextInfo Region="248, 36, 14, 10" Text="Nr" />
+                    <uc:OcrTextInfo Region="443, 36, 13, 10" Text="79" />
+                    <uc:OcrTextInfo Region="1337, 35, 34, 11" Text="Waluta" />
+                    <uc:OcrTextInfo Region="1372, 35, 28, 11" Text="konta" />
+                    <uc:OcrTextInfo Region="1400, 35, 16, 11" Text="KG" />
+                    <uc:OcrTextInfo Region="1475, 36, 20, 10" Text="PLN" />
+                    <uc:OcrTextInfo Region="12, 51, 32, 11" Text="Nazwa" />
+                    <uc:OcrTextInfo Region="44, 51, 32, 11" Text="banku" />
+                    <uc:OcrTextInfo Region="144, 52, 18, 10" Text="149" />
+                    <uc:OcrTextInfo Region="162, 52, 22, 10" Text="MLP" />
+                    <uc:OcrTextInfo Region="184, 50, 39, 12" Text="BIERUŃ" />
+                    <uc:OcrTextInfo Region="223, 51, 16, 11" Text="WE" />
+                    <uc:OcrTextInfo Region="249, 52, 22, 11" Text="Data" />
+                    <uc:OcrTextInfo Region="271, 52, 40, 12" Text="wyciągu" />
+                    <uc:OcrTextInfo Region="366, 52, 41, 12" Text="01/12/26" />
+                    <uc:OcrTextInfo Region="1338, 51, 29, 11" Text="Konto" />
+                    <uc:OcrTextInfo Region="1367, 51, 48, 13" Text="pośrednie" />
+                    <uc:OcrTextInfo Region="1474, 52, 46, 10" Text="130-1-149" />
+                    <uc:OcrTextInfo Region="12, 67, 29, 11" Text="Konto" />
+                    <uc:OcrTextInfo Region="42, 66, 45, 12" Text="bankowe" />
+                    <uc:OcrTextInfo Region="144, 66, 95, 12" Text="361050008610000091" />
+                    <uc:OcrTextInfo Region="249, 66, 27, 11" Text="Bilans" />
+                    <uc:OcrTextInfo Region="276, 67, 41, 11" Text="otwarcia" />
+                    <uc:OcrTextInfo Region="414, 67, 21, 11" Text="0,00" />
+                    <uc:OcrTextInfo Region="435, 66, 20, 11" Text="PLN" />
+                    <uc:OcrTextInfo Region="12, 81, 27, 11" Text="IBAN" />
+                    <uc:OcrTextInfo Region="144, 81, 94, 11" Text="PL3610500086100000" />
+                    <uc:OcrTextInfo Region="249, 81, 27, 11" Text="Bilans" />
+                    <uc:OcrTextInfo Region="276, 81, 51, 13" Text="zamknięcia" />
+                    <uc:OcrTextInfo Region="414, 82, 21, 11" Text="0,00" />
+                    <uc:OcrTextInfo Region="435, 82, 21, 10" Text="PLN" />
+                    <uc:OcrTextInfo Region="12, 96, 21, 12" Text="Kod" />
+                    <uc:OcrTextInfo Region="33, 96, 56, 13" Text="BIC/SWIFT" />
+                    <uc:OcrTextInfo Region="248, 96, 37, 11" Text="Ráżnica" />
+                    <uc:OcrTextInfo Region="414, 97, 21, 11" Text="0,00" />
+                    <uc:OcrTextInfo Region="435, 96, 21, 11" Text="PLN" />
+                    <uc:OcrTextInfo Region="12, 112, 29, 10" Text="Konto" />
+                    <uc:OcrTextInfo Region="42, 112, 16, 11" Text="KG" />
+                    <uc:OcrTextInfo Region="144, 112, 71, 10" Text="110-1-14902011" />
+                    <uc:OcrTextInfo Region="63, 152, 43, 13" Text="/Niewybr" />
+                    <uc:OcrTextInfo Region="137, 153, 31, 10" Text="Zewn." />
+                    <uc:OcrTextInfo Region="168, 152, 21, 11" Text="kod" />
+                    <uc:OcrTextInfo Region="189, 153, 39, 12" Text="operacji" />
+                    <uc:OcrTextInfo Region="235, 152, 29, 11" Text="Wew." />
+                    <uc:OcrTextInfo Region="264, 152, 21, 11" Text="kod" />
+                    <uc:OcrTextInfo Region="285, 154, 18, 11" Text="op." />
+                    <uc:OcrTextInfo Region="315, 153, 23, 10" Text="Data" />
+                    <uc:OcrTextInfo Region="339, 153, 34, 12" Text="pazycji" />
+                    <uc:OcrTextInfo Region="373, 153, 41, 12" Text="wyciągu" />
+                    <uc:OcrTextInfo Region="435, 153, 23, 10" Text="Data" />
+                    <uc:OcrTextInfo Region="458, 154, 39, 12" Text="wymag." />
+                    <uc:OcrTextInfo Region="497, 153, 41, 13" Text="wyciągu" />
+                    <uc:OcrTextInfo Region="559, 153, 14, 10" Text="ID" />
+                    <uc:OcrTextInfo Region="573, 152, 41, 13" Text="KG/dok." />
+                    <uc:OcrTextInfo Region="974, 153, 18, 10" Text="Wn" />
+                    <uc:OcrTextInfo Region="993, 154, 6, 9" Text="-" />
+                    <uc:OcrTextInfo Region="1000, 152, 23, 11" Text="Wal." />
+                    <uc:OcrTextInfo Region="1024, 152, 13, 11" Text="PI." />
+                    <uc:OcrTextInfo Region="1059, 153, 15, 10" Text="Ma" />
+                    <uc:OcrTextInfo Region="1074, 154, 7, 9" Text="-" />
+                    <uc:OcrTextInfo Region="1081, 152, 23, 11" Text="Wal." />
+                    <uc:OcrTextInfo Region="1105, 152, 13, 11" Text="PI." />
+                    <uc:OcrTextInfo Region="1140, 153, 29, 10" Text="Kwota" />
+                    <uc:OcrTextInfo Region="1170, 153, 33, 12" Text="upustu" />
+                    <uc:OcrTextInfo Region="1204, 155, 7, 8" Text="-" />
+                    <uc:OcrTextInfo Region="1211, 152, 32, 12" Text="waluta" />
+                    <uc:OcrTextInfo Region="1243, 152, 42, 13" Text="platności" />
+                    <uc:OcrTextInfo Region="1307, 153, 30, 11" Text="Kwota" />
+                    <uc:OcrTextInfo Region="1337, 153, 23, 10" Text="VAT" />
+                    <uc:OcrTextInfo Region="1359, 153, 7, 10" Text="-" />
+                    <uc:OcrTextInfo Region="1366, 152, 31, 11" Text="waluta" />
+                    <uc:OcrTextInfo Region="1398, 152, 42, 13" Text="platności" />
+                    <uc:OcrTextInfo Region="1461, 153, 31, 11" Text="Kwota" />
+                    <uc:OcrTextInfo Region="1492, 152, 47, 12" Text="razliczona" />
+                    <uc:OcrTextInfo Region="23, 168, 8, 11" Text="1" />
+                    <uc:OcrTextInfo Region="134, 167, 33, 12" Text="XX14A" />
+                    <uc:OcrTextInfo Region="234, 168, 13, 10" Text="PL" />
+                    <uc:OcrTextInfo Region="248, 168, 17, 10" Text="149" />
+                    <uc:OcrTextInfo Region="264, 168, 33, 10" Text="XX14A" />
+                    <uc:OcrTextInfo Region="313, 167, 41, 12" Text="01/12/26" />
+                    <uc:OcrTextInfo Region="433, 167, 41, 12" Text="01/12/26" />
+                    <uc:OcrTextInfo Region="983, 167, 48, 12" Text="108.488,10" />
+                    <uc:OcrTextInfo Region="1032, 168, 20, 10" Text="PLN" />
+                    <uc:OcrTextInfo Region="1482, 167, 48, 12" Text="108.488,10" />
+                    <uc:OcrTextInfo Region="1533, 168, 21, 10" Text="PLN" />
+                    <uc:OcrTextInfo Region="1558, 168, 9, 10" Text="S" />
+                    <uc:OcrTextInfo Region="23, 184, 8, 11" Text="2" />
+                    <uc:OcrTextInfo Region="135, 184, 34, 10" Text="BICCA" />
+                    <uc:OcrTextInfo Region="234, 184, 13, 10" Text="PL" />
+                    <uc:OcrTextInfo Region="248, 184, 15, 10" Text="PH" />
+                    <uc:OcrTextInfo Region="313, 183, 41, 12" Text="01/12/26" />
+                    <uc:OcrTextInfo Region="433, 183, 41, 12" Text="01/12/26" />
+                    <uc:OcrTextInfo Region="1068, 184, 44, 11" Text="63.165,00" />
+                    <uc:OcrTextInfo Region="1113, 184, 20, 10" Text="PLN" />
+                    <uc:OcrTextInfo Region="1558, 183, 9, 11" Text="P" />
+                    <uc:OcrTextInfo Region="23, 200, 8, 11" Text="3" />
+                    <uc:OcrTextInfo Region="135, 200, 38, 11" Text="BOCCA" />
+                    <uc:OcrTextInfo Region="234, 200, 13, 10" Text="PL" />
+                    <uc:OcrTextInfo Region="247, 200, 38, 11" Text="BOCCA" />
+                    <uc:OcrTextInfo Region="313, 199, 41, 12" Text="01/12/26" />
+                    <uc:OcrTextInfo Region="433, 199, 41, 12" Text="01/12/26" />
+                    <uc:OcrTextInfo Region="1068, 200, 44, 11" Text="45.323,10" />
+                    <uc:OcrTextInfo Region="1113, 200, 20, 10" Text="PLN" />
+                    <uc:OcrTextInfo Region="1481, 198, 52, 14" Text="(45.323,10)" />
+                    <uc:OcrTextInfo Region="1533, 199, 21, 12" Text="PLN" />
+                    <uc:OcrTextInfo Region="1558, 200, 9, 10" Text="I" />
+                    <uc:OcrTextInfo Region="23, 216, 8, 10" Text="4" />
+                    <uc:OcrTextInfo Region="313, 215, 41, 12" Text="01/12/26" />
+                    <uc:OcrTextInfo Region="433, 215, 41, 12" Text="01/12/26" />
+                    <uc:OcrTextInfo Region="23, 232, 8, 10" Text="5" />
+                    <uc:OcrTextInfo Region="313, 231, 41, 13" Text="01/12/26" />
+                    <uc:OcrTextInfo Region="433, 231, 41, 12" Text="01/12/26" />
+                    <uc:OcrTextInfo Region="96, 639, 24, 12" Text="Ilość" />
+                    <uc:OcrTextInfo Region="120, 640, 35, 13" Text="pazycji" />
+                    <uc:OcrTextInfo Region="175, 639, 31, 12" Text="Kwota" />
+                    <uc:OcrTextInfo Region="1391, 641, 34, 14" Text="Rogwiń" />
+                    <uc:OcrTextInfo Region="1425, 641, 45, 14" Text="wszystkie" />
+                    <uc:OcrTextInfo Region="1497, 641, 25, 14" Text="Zwiń" />
+                    <uc:OcrTextInfo Region="1522, 641, 45, 14" Text="wszystkie" />
+                    <uc:OcrTextInfo Region="16, 653, 65, 13" Text="Przychodzące" />
+                    <uc:OcrTextInfo Region="167, 653, 8, 11" Text="1" />
+                    <uc:OcrTextInfo Region="195, 654, 49, 11" Text="108.488,10" />
+                    <uc:OcrTextInfo Region="245, 654, 20, 10" Text="PLN" />
+                    <uc:OcrTextInfo Region="16, 668, 61, 14" Text="Wychodzące" />
+                    <uc:OcrTextInfo Region="167, 669, 8, 10" Text="2" />
+                    <uc:OcrTextInfo Region="195, 669, 49, 10" Text="108.488,10" />
+                    <uc:OcrTextInfo Region="245, 669, 20, 10" Text="PLN" />
+                    <uc:OcrTextInfo Region="1383, 667, 54, 13" Text="Propozycja" />
+                    <uc:OcrTextInfo Region="1437, 666, 28, 14" Text="księg." />
+                    <uc:OcrTextInfo Region="1466, 666, 16, 12" Text="dlla" />
+                    <uc:OcrTextInfo Region="1482, 666, 72, 14" Text="nierozliczonych" />
+                    <uc:OcrTextInfo Region="1554, 669, 22, 10" Text="poz." />
+                    <uc:OcrTextInfo Region="15, 707, 51, 14" Text="Zapamiętaj" />
+                    <uc:OcrTextInfo Region="65, 707, 41, 11" Text="dokum..." />
+                    <uc:OcrTextInfo Region="134, 707, 39, 14" Text="Zamknij" />
+                    <uc:OcrTextInfo Region="214, 707, 33, 14" Text="Anuluj" />
+                  </scg:List>
+                </uc:CVCache.OcrTexts>
+              </uc:CVCache>
+            </scg:List>
+          </uc:CvCacheContainer.Caches>
+        </uc:CvCacheContainer>
+      </p:CVScope.DesignTimeCacheContainer>
+      <p:CVScope.OCREngine>
+        <ActivityFunc x:TypeArguments="sd:Image, scg:IEnumerable(scg:KeyValuePair(sd1:Rectangle, x:String))">
+          <ActivityFunc.Argument>
+            <DelegateInArgument x:TypeArguments="sd:Image" Name="Image" />
+          </ActivityFunc.Argument>
+          <p1:UiPathScreenOCR ApiKey="{x:Null}" Endpoint="{x:Null}" Output="{x:Null}" PredictionId="{x:Null}" Text="{x:Null}" UseAccents="{x:Null}" UseLocalServer="{x:Null}" ComputeSkewAngle="False" ExtractWords="True" sap:VirtualizedContainerService.HintSize="400,25" sap2010:WorkflowViewState.IdRef="UiPathScreenOCR_3" Image="[Image]" Language="en" NoopExecution="False" Profile="Screen" Scale="1" Timeout="100000" UseSeparateOcrProcess="True" />
+        </ActivityFunc>
+      </p:CVScope.OCREngine>
+      <p:CVScope.Target>
+        <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="52dafbdb-8fe7-46f6-b831-85c043bdea22" InformativeScreenshot="0e5229aea70da02e32383c5f6afdf3a6" Selector="&lt;wnd app='sap business one.exe' cls='TMFrameClass' title='MLP - SAP Business One 10.0' /&gt;&lt;wnd aaname='Workspace' cls='TMMDIClientClass' /&gt;&lt;wnd cls='TMMDIChildClass' title='Wyciąg z konta - szczegóły' /&gt;" WaitForReady="INTERACTIVE">
+          <ui:Target.TimeoutMS>
+            <InArgument x:TypeArguments="x:Int32" />
+          </ui:Target.TimeoutMS>
+        </ui:Target>
+      </p:CVScope.Target>
+      <p:CVScope.UseLocalServer>
+        <InArgument x:TypeArguments="x:Boolean" />
+      </p:CVScope.UseLocalServer>
+    </p:CVScope>
+  </Sequence>
+</Activity>

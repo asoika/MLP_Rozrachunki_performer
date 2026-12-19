@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="lulzNOPQ-kecLhVV7n3kbw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="80, 328, 149, 13" ElementType="Text" ElementVisibilityArgument="Interactive" Guid="5a5074d9-7a95-446e-95be-0717f11a10f3" NativeTextArgument="Wyciągi bankowe i rozrachunki" ScopeSelectorArgument="&lt;wnd app='sap business one.exe' cls='TMFrameClass' title='MLP - SAP Business One 10.0' /&gt;" SearchSteps="TextNative" TargetType="NativeTextBased" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="13, 116, 283, 450" FuzzySelectorArgument="&lt;wnd aaname='Workspace' cls='TMMDIClientClass' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;&lt;wnd cls='TMMDIChildClass' title='Menu główne' matching:title='fuzzy' fuzzylevel:title='0.0' /&gt;&lt;ctrl name='Menu główne' role='client' automationid='' matching:name='fuzzy' fuzzylevel:name='0.0' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' check:text='Menu główne' /&gt;" Guid="974b76ad-f891-4d29-8f9d-a71c1f6ec2ff" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="7f17c9400d23182b04b89b962c6e8c80.jpg" xmlns="">0t0c-ytAlAUGJcwObwezxMg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

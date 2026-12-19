@@ -1,0 +1,204 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Initialize_Applications" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:s="clr-namespace:SAP_BusinessOne_Activities;assembly=SAP_BusinessOne Activities" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Drawing;assembly=System.Drawing.Common" xmlns:sd1="clr-namespace:System.Drawing;assembly=System.Drawing.Primitives" xmlns:ss="clr-namespace:System.Security;assembly=System.Private.CoreLib" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <x:Members>
+    <x:Property sap2010:Annotation.AnnotationText="Dictionary structure to store configuration data of the process (settings, constants and assets)." Name="in_Config" Type="InArgument(scg:Dictionary(x:String, x:Object))" />
+  </x:Members>
+  <VisualBasic.Settings>
+    <x:Null />
+  </VisualBasic.Settings>
+  <sap:VirtualizedContainerService.HintSize>396,292</sap:VirtualizedContainerService.HintSize>
+  <sap2010:WorkflowViewState.IdRef>Initialization_1</sap2010:WorkflowViewState.IdRef>
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Management.Automation</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>SAP_BusinessOne_Activities</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>UiPath.CV</x:String>
+      <x:String>UiPath.Vision.OCR</x:String>
+      <x:String>UiPath.OCR.Contracts</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>UiPath.CV.Activities</x:String>
+      <x:String>UiPath.OCR.Activities</x:String>
+      <x:String>UiPath.OCR.Contracts.Activities</x:String>
+      <x:String>UiPath.CV.Activities.Interfaces</x:String>
+      <x:String>UiPath.UIAutomationNext.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.CV</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities.Models</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>PresentationCore</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Composition</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Management.Automation</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Workflow</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>SAP_BusinessOne Activities</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Testing.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>UiPath.CV</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Core</AssemblyReference>
+      <AssemblyReference>UiPath.Vision.Core</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Contracts</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Reflection.MetadataLoadContext</AssemblyReference>
+      <AssemblyReference>UiPath.CV.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence sap2010:Annotation.AnnotationText="Open applications used in the process and do necessary initialization procedures (e.g., login)." DisplayName="Initialize All Applications" sap:VirtualizedContainerService.HintSize="871,1829" sap2010:WorkflowViewState.IdRef="Sequence_9">
+    <Sequence.Variables>
+      <Variable x:TypeArguments="x:String" Name="username" />
+      <Variable x:TypeArguments="ss:SecureString" Name="password" />
+    </Sequence.Variables>
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+        <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <ui:LogMessage DisplayName="Log message (Initialize applications)" sap:VirtualizedContainerService.HintSize="452,175" sap2010:WorkflowViewState.IdRef="LogMessage_1" Level="Trace" Message="[&quot;Opening applications...&quot;]" />
+    <ui:KillProcess ContinueOnError="{x:Null}" Process="{x:Null}" AppliesTo="OnlyCurrentUser" DisplayName="Kill Process" sap:VirtualizedContainerService.HintSize="452,175" sap2010:WorkflowViewState.IdRef="KillProcess_1" ProcessName="SAP Business One.exe" />
+    <ui:GetRobotCredential TimeoutMS="{x:Null}" AssetName="SapBusinessOne_credentials" CacheStrategy="None" DisplayName="Get Credential" sap:VirtualizedContainerService.HintSize="452,176" sap2010:WorkflowViewState.IdRef="GetRobotCredential_1" Password="[password]" Username="[username]" />
+    <s:SAPBusinessOne_Login sap:VirtualizedContainerService.HintSize="452,175" sap2010:WorkflowViewState.IdRef="SAPBusinessOne_Login_1" SapPassword="[password]" SapUsername="[username]" />
+    <uix:NApplicationCard AttachMode="ByInstance" CloseMode="[UiPath.UIAutomationNext.Enums.NAppCloseMode.Never]" DisplayName="MLP - SAP Business One 10.0" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="452,1074" sap2010:WorkflowViewState.IdRef="NApplicationCard_2" OpenMode="[UiPath.UIAutomationNext.Enums.NAppOpenMode.Never]" ScopeGuid="c30ac21c-5459-432d-8a5c-909cdba3e3c8" Version="V2">
+      <uix:NApplicationCard.Body>
+        <ActivityAction x:TypeArguments="x:Object">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+          </ActivityAction.Argument>
+          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="450,827" sap2010:WorkflowViewState.IdRef="Sequence_10">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Anuluj'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,194" sap2010:WorkflowViewState.IdRef="NClick_1" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="c30ac21c-5459-432d-8a5c-909cdba3e3c8" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable ContentHash="cL3BuNtgnkKOtkXOW0rQcA" DesignTimeRectangle="612, 487, 27, 12" ElementType="Text" ElementVisibilityArgument="Interactive" Guid="e5bbecb8-936c-4c04-869e-7f5b41a02274" InformativeScreenshot="d73fff2b2f05ebf073286590e7d1c805.jpg" NativeTextArgument="Anuluj" Reference="-QShQv1c1kOkvjbFYshpdg/eaabiUI4hkqN7xwzP7MeMQ" ScopeSelectorArgument="&lt;wnd app='sap business one.exe' cls='TMFrameClass' title='MLP - SAP Business One 10.0' /&gt;" SearchSteps="TextNative" TargetType="NativeTextBased" Version="V6" WaitForReadyArgument="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                      <uix:Target DesignTimeRectangle="427, 285, 669, 230" FuzzySelectorArgument="&lt;wnd aaname='Workspace' cls='TMMDIClientClass' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;&lt;wnd cls='TMMDIChildClass' title='Wybierz oddział domyślny' matching:title='fuzzy' fuzzylevel:title='0.0' /&gt;&lt;ctrl name='Wybierz oddział domyślny' role='client' automationid='' matching:name='fuzzy' fuzzylevel:name='0.0' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' check:text='Wybierz oddział domyślny' /&gt;" Guid="661be620-ce23-4a38-84b3-34da9bdf4868" SearchSteps="FuzzySelector" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NClick.Target>
+            </uix:NClick>
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Banki'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,194" sap2010:WorkflowViewState.IdRef="NClick_2" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="c30ac21c-5459-432d-8a5c-909cdba3e3c8" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable ContentHash="Sissu6PtnUyd3atI3pMFTg" DesignTimeRectangle="65, 378, 27, 13" ElementType="Text" ElementVisibilityArgument="Interactive" Guid="a44b0057-fea4-4931-969d-f9ec9b1d96a0" InformativeScreenshot="b70304fc1248c0a8faab526c97b4b592.jpg" NativeTextArgument="Banki" Reference="-QShQv1c1kOkvjbFYshpdg/ilbvTaJH2EmBJXLfZ-azpw" ScopeSelectorArgument="&lt;wnd app='sap business one.exe' cls='TMFrameClass' title='MLP - SAP Business One 10.0' /&gt;" SearchSteps="TextNative" TargetType="NativeTextBased" Version="V6" WaitForReadyArgument="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                      <uix:Target DesignTimeRectangle="13, 116, 283, 450" FuzzySelectorArgument="&lt;wnd aaname='Workspace' cls='TMMDIClientClass' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;&lt;wnd cls='TMMDIChildClass' title='Menu główne' matching:title='fuzzy' fuzzylevel:title='0.0' /&gt;&lt;ctrl name='Menu główne' role='client' automationid='' matching:name='fuzzy' fuzzylevel:name='0.0' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' check:text='Menu główne' /&gt;" Guid="5e2f1583-3285-4298-8f65-14f669264ada" SearchSteps="FuzzySelector" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NClick.Target>
+            </uix:NClick>
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Wyciągi'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,194" sap2010:WorkflowViewState.IdRef="NClick_3" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="c30ac21c-5459-432d-8a5c-909cdba3e3c8" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable ContentHash="lulzNOPQ-kecLhVV7n3kbw" DesignTimeRectangle="80, 328, 149, 13" ElementType="Text" ElementVisibilityArgument="Interactive" Guid="5a5074d9-7a95-446e-95be-0717f11a10f3" InformativeScreenshot="7f17c9400d23182b04b89b962c6e8c80.jpg" NativeTextArgument="Wyciągi bankowe i rozrachunki" Reference="-QShQv1c1kOkvjbFYshpdg/3FA3_Uc-LUiwQMgvBP86zA" ScopeSelectorArgument="&lt;wnd app='sap business one.exe' cls='TMFrameClass' title='MLP - SAP Business One 10.0' /&gt;" SearchSteps="TextNative" TargetType="NativeTextBased" Version="V6" WaitForReadyArgument="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                      <uix:Target DesignTimeRectangle="13, 116, 283, 450" FuzzySelectorArgument="&lt;wnd aaname='Workspace' cls='TMMDIClientClass' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;&lt;wnd cls='TMMDIChildClass' title='Menu główne' matching:title='fuzzy' fuzzylevel:title='0.0' /&gt;&lt;ctrl name='Menu główne' role='client' automationid='' matching:name='fuzzy' fuzzylevel:name='0.0' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' check:text='Menu główne' /&gt;" Guid="974b76ad-f891-4d29-8f9d-a71c1f6ec2ff" SearchSteps="FuzzySelector" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NClick.Target>
+            </uix:NClick>
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Przetwarzanie'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,185" sap2010:WorkflowViewState.IdRef="NClick_4" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="c30ac21c-5459-432d-8a5c-909cdba3e3c8" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable ContentHash="O_5Nz9O5nECb91m1Ux0LCQ" DesignTimeRectangle="102, 353, 143, 13" ElementType="Text" ElementVisibilityArgument="Interactive" Guid="136cdeaa-2988-4e4f-a82e-1360039f5ce5" InformativeScreenshot="52b6d46da60e66ef6b96d55d27fc77d4.jpg" NativeTextArgument="Przetwarzanie wyciągu z konta" Reference="-QShQv1c1kOkvjbFYshpdg/9EfxJsMYWkqegbERs_buqA" ScopeSelectorArgument="&lt;wnd app='sap business one.exe' cls='TMFrameClass' title='MLP - SAP Business One 10.0' /&gt;" SearchSteps="TextNative" TargetType="NativeTextBased" Version="V6" WaitForReadyArgument="Interactive" />
+              </uix:NClick.Target>
+            </uix:NClick>
+          </Sequence>
+        </ActivityAction>
+      </uix:NApplicationCard.Body>
+      <uix:NApplicationCard.OCREngine>
+        <ActivityFunc x:TypeArguments="sd:Image, scg:IEnumerable(scg:KeyValuePair(sd1:Rectangle, x:String))">
+          <ActivityFunc.Argument>
+            <DelegateInArgument x:TypeArguments="sd:Image" Name="Image" />
+          </ActivityFunc.Argument>
+        </ActivityFunc>
+      </uix:NApplicationCard.OCREngine>
+      <uix:NApplicationCard.TargetApp>
+        <uix:TargetApp Area="-8, -8, 1524, 740" ContentHash="3vk8RSxwXkucvpMdPXofYg" FilePath="C:\Program Files\SAP\SAP Business One\sap business one.exe" IconBase64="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" InformativeScreenshot="9a6c259e7fa23f7172c7acf6bcd02012.jpg" Reference="-QShQv1c1kOkvjbFYshpdg/BcHUaSvYQE2TWGa4dAugjg" Selector="&lt;wnd app='sap business one.exe' cls='TMFrameClass' title='MLP - SAP Business One 10.0' /&gt;" Version="V3">
+          <uix:TargetApp.Arguments>
+            <InArgument x:TypeArguments="x:String" />
+          </uix:TargetApp.Arguments>
+          <uix:TargetApp.WorkingDirectory>
+            <InArgument x:TypeArguments="x:String" />
+          </uix:TargetApp.WorkingDirectory>
+        </uix:TargetApp>
+      </uix:NApplicationCard.TargetApp>
+    </uix:NApplicationCard>
+  </Sequence>
+</Activity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Av8WLpHm0E-GVeMradwThQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="b2ec2da8-f319-436b-9f01-6eda1279f978" CvTextArea="71, 196, 54, 12" CvTextArgument="74 2026-12" CvType="Text" DesignTimeRectangle="76, 281, 54, 11" ElementType="Text" ElementVisibilityArgument="Interactive" Guid="c93a33c9-b840-48bd-b4f8-36694aa1e56d" ScopeSelectorArgument="&lt;wnd app='sap business one.exe' cls='TMFrameClass' title='MLP - SAP Business One 10.0' /&gt;&lt;wnd aaname='Workspace' cls='TMMDIClientClass' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="b89b53765d6db78bc10d0bae81ae2199.jpg" xmlns="">0JjP-w7yQEUiRk_dumisSxg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,13 @@
+﻿{
+  "Name": "MLP - SAP Business One 10.0",
+  "Type": "Screen",
+  "Id": "BcHUaSvYQE2TWGa4dAugjg",
+  "Reference": "-QShQv1c1kOkvjbFYshpdg/BcHUaSvYQE2TWGa4dAugjg",
+  "ParentRef": "-QShQv1c1kOkvjbFYshpdg/1BMmr9dSKEalwarS_axfOw",
+  "Created": "2026-12-10T11:53:07.2163439Z",
+  "Updated": "2026-12-10T11:53:07.2163439Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.3.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.7.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

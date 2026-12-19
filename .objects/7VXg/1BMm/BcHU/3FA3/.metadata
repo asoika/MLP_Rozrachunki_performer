@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Wyciągi",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "3FA3_Uc-LUiwQMgvBP86zA",
+  "Reference": "-QShQv1c1kOkvjbFYshpdg/3FA3_Uc-LUiwQMgvBP86zA",
+  "ParentRef": "-QShQv1c1kOkvjbFYshpdg/BcHUaSvYQE2TWGa4dAugjg",
+  "Created": "2026-12-10T11:58:10.7243576Z",
+  "Updated": "2026-12-10T11:58:10.7243576Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.3.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.7.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="J0yDABJtLUCi1g1YWpGNYA" Reference="-QShQv1c1kOkvjbFYshpdg/_MogO201hE2oqLqE0zP5ig" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="1430, 102, 36, 14" ElementType="Text" ElementVisibilityArgument="Visible" Guid="85463237-a6b6-467d-9571-d2011199e289" NativeTextArgument="Szukaj" ScopeSelectorArgument="&lt;wnd app='sap business one.exe' cls='TMFrameClass' title='MLP - SAP Business One 10.0' /&gt;" SearchSteps="TextNative" TargetType="NativeTextBased" Version="V6" WaitForReadyArgument="[UiPath.UIAutomationNext.Enums.NWaitForReady.Complete]">
+      <imageRef attrName="InformativeScreenshot" originalValue="9f076a0535186fade8e7d1c55431cb37.jpg" xmlns="">0l1lzBkw9xkS3Vcsc08Hqrg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

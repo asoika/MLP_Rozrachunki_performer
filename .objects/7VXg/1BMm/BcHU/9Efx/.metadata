@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Przetwarzanie",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "9EfxJsMYWkqegbERs_buqA",
+  "Reference": "-QShQv1c1kOkvjbFYshpdg/9EfxJsMYWkqegbERs_buqA",
+  "ParentRef": "-QShQv1c1kOkvjbFYshpdg/BcHUaSvYQE2TWGa4dAugjg",
+  "Created": "2026-12-10T11:59:27.4517436Z",
+  "Updated": "2026-12-10T11:59:27.4517436Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.3.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.7.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
